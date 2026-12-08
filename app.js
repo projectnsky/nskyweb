@@ -498,7 +498,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderGallery("all");
 
   // Pause other showcase videos when one starts playing
-  const showcaseVids = document.querySelectorAll(".video-card video, .cms-video-grid video");
+  const showcaseVids = document.querySelectorAll(".video-card video, .cms-video-grid video, .stream-duo-video video, .split-showcase video:not([autoplay])");
   showcaseVids.forEach((v) => {
     v.addEventListener("play", () => {
       showcaseVids.forEach((other) => {
@@ -507,10 +507,34 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
-  // Combined Videos & Gallery section tab toggle
+  // Collapsible Videos & Screenshot Gallery + tab toggle
+  const mediaCollapseCard = document.getElementById("media-collapse-card");
+  const mediaCollapseBtn = document.getElementById("media-collapse-btn");
+  const mediaCollapseBody = document.getElementById("media-collapse-body");
+  const mediaCollapseLbl = document.getElementById("media-collapse-lbl");
   const mediaModeBtns = document.querySelectorAll("[data-media-tab]");
   const paneVideos = document.getElementById("media-pane-videos");
   const paneGallery = document.getElementById("media-pane-gallery");
+
+  function setMediaCollapsed(open) {
+    if (!mediaCollapseCard || !mediaCollapseBtn || !mediaCollapseBody) return;
+    mediaCollapseCard.classList.toggle("open", open);
+    mediaCollapseBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    mediaCollapseBody.hidden = !open;
+    if (mediaCollapseLbl) {
+      mediaCollapseLbl.textContent = open ? "Hide videos & photos" : "Show videos & photos";
+    }
+    if (!open && paneVideos) {
+      paneVideos.querySelectorAll("video").forEach((v) => { if (!v.paused) v.pause(); });
+    }
+  }
+
+  if (mediaCollapseBtn && mediaCollapseBody) {
+    mediaCollapseBtn.addEventListener("click", () => {
+      setMediaCollapsed(mediaCollapseBody.hidden);
+    });
+  }
+
   function setMediaTab(tab) {
     mediaModeBtns.forEach((b) => {
       const active = b.getAttribute("data-media-tab") === tab;
@@ -519,15 +543,21 @@ document.addEventListener("DOMContentLoaded", () => {
     });
     if (paneVideos) paneVideos.hidden = tab !== "videos";
     if (paneGallery) paneGallery.hidden = tab !== "gallery";
-    if (tab !== "videos") {
-      showcaseVids.forEach((v) => { if (!v.paused) v.pause(); });
+    if (tab !== "videos" && paneVideos) {
+      paneVideos.querySelectorAll("video").forEach((v) => { if (!v.paused) v.pause(); });
     }
   }
   mediaModeBtns.forEach((btn) => {
     btn.addEventListener("click", () => setMediaTab(btn.getAttribute("data-media-tab")));
   });
   document.querySelectorAll("[data-open-videos]").forEach((link) => {
-    link.addEventListener("click", () => setMediaTab("videos"));
+    link.addEventListener("click", () => {
+      setMediaCollapsed(true);
+      setMediaTab("videos");
+    });
+  });
+  document.querySelectorAll('a[href="#media"]').forEach((link) => {
+    link.addEventListener("click", () => setMediaCollapsed(true));
   });
 
   // Session-aware Visit Head Count

@@ -131,7 +131,8 @@ strong {
 .theme-switcher-grid > *,
 .perf-layout > *,
 .options-grid > *,
-.free-support-grid > * {
+.free-support-grid > *,
+.stream-duo-grid > * {
   min-width: 0;
 }
 
@@ -729,6 +730,59 @@ section {
   justify-content: center;
   color: var(--accent);
   flex-shrink: 0;
+}
+
+/* ==================== SIDE-BY-SIDE ONLINE VIDEO & MUSIC STREAMING ==================== */
+.stream-duo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
+}
+
+.stream-duo-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-xl);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.stream-duo-video video {
+  width: 100%;
+  aspect-ratio: 1900 / 896;
+  object-fit: contain;
+  background-color: #000000;
+  display: block;
+}
+
+.stream-duo-body {
+  padding: 0 4px 4px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.stream-duo-body h3 {
+  font-size: 19px;
+  line-height: 26px;
+  font-weight: 500;
+  color: var(--text-primary);
+  margin: 0 0 8px;
+}
+
+.stream-duo-body > p {
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.stream-duo-body .spec-list {
+  margin-top: 16px;
+  gap: 10px;
 }
 
 /* ==================== SEGMENTED TAB BARS (CMS, IFE, MEDIA) ==================== */
@@ -1453,7 +1507,93 @@ section {
   margin-bottom: 8px;
 }
 
-/* ==================== VIDEOS & SCREENSHOT GALLERY ==================== */
+/* ==================== VIDEOS & SCREENSHOT GALLERY (COLLAPSIBLE) ==================== */
+.media-collapse-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-xl);
+  overflow: hidden;
+  transition: border-color var(--dur-fast) var(--ease);
+}
+
+.media-collapse-card:hover {
+  border-color: var(--hairline-strong);
+}
+
+.media-collapse-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 28px 32px;
+  background: transparent;
+  border: 0;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+
+.media-collapse-trigger .section-head {
+  margin-bottom: 0;
+}
+
+.media-collapse-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  height: 40px;
+  padding: 0 16px;
+  border-radius: var(--r-sm);
+  background-color: var(--bg-raised);
+  border: 1px solid var(--hairline-strong);
+  color: var(--text-primary);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 500;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: background-color var(--dur-fast) var(--ease), border-color var(--dur-fast) var(--ease);
+}
+
+.media-collapse-trigger:hover .media-collapse-pill {
+  background-color: var(--bg-raised-hover);
+}
+
+.media-collapse-chev {
+  transition: transform var(--dur-fast) var(--ease);
+}
+
+.media-collapse-card.open .media-collapse-chev {
+  transform: rotate(180deg);
+}
+
+.media-collapse-body {
+  padding: 0 32px 32px;
+  border-top: 1px solid var(--hairline);
+}
+
+.media-collapse-toolbar {
+  padding-top: 24px;
+}
+
+@media (max-width: 760px) {
+  .media-collapse-trigger {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 20px;
+    gap: 16px;
+  }
+  .media-collapse-pill {
+    width: 100%;
+    justify-content: center;
+  }
+  .media-collapse-body {
+    padding: 0 20px 24px;
+  }
+}
+
 .video-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2022,6 +2162,7 @@ footer {
   .theme-switcher-grid,
   .perf-layout,
   .video-grid,
+  .stream-duo-grid,
   .options-grid,
   .free-support-grid {
     grid-template-columns: minmax(0, 1fr);

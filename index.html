@@ -529,8 +529,81 @@
     </div>
   </section>
 
+  <!-- ==================== ONLINE VIDEO & MUSIC PLAYBACK (SIDE BY SIDE) ==================== -->
+  <section id="music">
+    <div class="container">
+      <div class="section-head">
+        <div class="avionics-kicker">Gate-to-gate online streaming</div>
+        <h2>Search and stream any online video or song directly from your seat</h2>
+        <p>Browse curated cabin shelves or search online for any video, track, or artist directly on the seatback display — streamed live from boarding to arrival with zero disk space required</p>
+      </div>
+
+      <div class="stream-duo-grid">
+        <!-- Left: Online Video Playback -->
+        <div class="stream-duo-card">
+          <div class="bezel-frame">
+            <div class="bezel-bar">
+              <span class="bezel-bar-left"><span class="status-dot"></span>Seatback IFE · Online video search</span>
+              <span class="bezel-bar-hint">0:46</span>
+            </div>
+            <div class="bezel-screen stream-duo-video">
+              <video controls preload="metadata" playsinline>
+                <source src="assets/videos/video-review.mp4#t=0.5" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+
+          <div class="stream-duo-body">
+            <h3>Online video search &amp; cinema shelves</h3>
+            <p>Search online for any video you want to watch directly from your seat, alongside built-in cinema categories and your local PC movie library.</p>
+            <ul class="spec-list">
+              <li>
+                <span class="spec-icon-box"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span><strong>Live video search:</strong> Open the <strong>Online</strong> tab on any seatback display to find and stream videos on demand</span>
+              </li>
+              <li>
+                <span class="spec-icon-box"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span><strong>Cabin-aware playback:</strong> Supports fullscreen viewing and pauses automatically during crew PA or safety briefings</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Right: Online Music Playback -->
+        <div class="stream-duo-card">
+          <div class="bezel-frame">
+            <div class="bezel-bar">
+              <span class="bezel-bar-left"><span class="status-dot"></span>Seatback IFE · Online music &amp; albums</span>
+              <span class="bezel-bar-hint">0:47</span>
+            </div>
+            <div class="bezel-screen stream-duo-video">
+              <video controls preload="metadata" playsinline>
+                <source src="assets/videos/music-review.mp4#t=0.5" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+
+          <div class="stream-duo-body">
+            <h3>Predefined cabin albums &amp; online song search</h3>
+            <p>Play built-in cabin albums organized by genre or search online for any song or artist and keep listening throughout your flight.</p>
+            <ul class="spec-list">
+              <li>
+                <span class="spec-icon-box"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span><strong>Curated albums &amp; live search:</strong> Switch between predefined genre playlists and online track search in one tap</span>
+              </li>
+              <li>
+                <span class="spec-icon-box"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+                <span><strong>Persistent mini-player:</strong> Keep music playing in the background while checking the moving map, news, or games</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ==================== PASSENGER SEATBACK IFE EXPLORER ==================== -->
-  <section id="ife">
+  <section class="section-alt" id="ife">
     <div class="container">
       <div class="section-head">
         <div class="avionics-kicker">Seatback entertainment</div>
@@ -563,7 +636,7 @@
   </section>
 
   <!-- ==================== MOBILE COMPANION (PHONE & TABLET) ==================== -->
-  <section class="section-alt" id="mobile">
+  <section id="mobile">
     <div class="container">
       <div class="split-showcase">
         <div class="bezel-frame">
@@ -614,7 +687,7 @@
   </section>
 
   <!-- ==================== NSKYAPP COMPANION CUSTOMIZATION ==================== -->
-  <section id="companion">
+  <section class="section-alt" id="companion">
     <div class="container">
       <div class="section-head">
         <div class="avionics-kicker">Windows system tray companion</div>
@@ -669,7 +742,7 @@
   </section>
 
   <!-- ==================== PERFORMANCE & VRAM FOOTPRINT ==================== -->
-  <section class="section-alt" id="performance">
+  <section id="performance">
     <div class="container">
       <div class="section-head">
         <div class="avionics-kicker">Resource footprint</div>
@@ -713,104 +786,121 @@
     </div>
   </section>
 
-  <!-- ==================== UNIFIED VIDEOS & SCREENSHOT GALLERY ==================== -->
-  <section id="media">
+  <!-- ==================== UNIFIED VIDEOS & SCREENSHOT GALLERY (COLLAPSIBLE) ==================== -->
+  <section class="section-alt" id="media">
     <div class="container">
-      <div class="section-head-row">
-        <div class="section-head">
-          <div class="avionics-kicker">Walkthroughs &amp; captures</div>
-          <h2>Videos and screenshot gallery</h2>
-          <p>Watch unedited in-sim footage from inside the PMDG 777 cabin or filter 25 full-resolution captures by system</p>
-        </div>
+      <div class="media-collapse-card" id="media-collapse-card">
+        <button
+          type="button"
+          class="media-collapse-trigger"
+          id="media-collapse-btn"
+          aria-expanded="false"
+          aria-controls="media-collapse-body"
+        >
+          <div class="section-head">
+            <div class="avionics-kicker">Walkthroughs &amp; captures · 4 videos · 25 photos</div>
+            <h2>Videos and screenshot gallery</h2>
+            <p>Click to view unedited in-sim footage from inside the PMDG 777 cabin and 25 full-resolution captures filtered by system</p>
+          </div>
 
-        <div class="segmented-bar" role="tablist" aria-label="Media format">
-          <button type="button" class="media-mode-btn active" data-media-tab="videos">
-            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
-            Video walkthroughs
-            <span class="tab-count">4</span>
-          </button>
-          <button type="button" class="media-mode-btn" data-media-tab="gallery">
-            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
-            Photo gallery
-            <span class="tab-count">25</span>
-          </button>
-        </div>
-      </div>
+          <span class="media-collapse-pill">
+            <span id="media-collapse-lbl">Show videos &amp; photos</span>
+            <svg class="ic media-collapse-chev" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </span>
+        </button>
 
-      <!-- Pane 1: Videos -->
-      <div id="media-pane-videos">
-        <div class="video-grid">
-          <div class="video-card">
-            <video controls preload="metadata" poster="assets/posters/ife-walkthrough.jpg">
-              <source src="assets/videos/ife-walkthrough.mp4" type="video/mp4" />
-            </video>
-            <div class="video-meta">
-              <div class="video-meta-top">
-                <h3>Seatback IFE, online media, and phone pairing</h3>
-                <span class="dur-readout">1:33</span>
-              </div>
-              <p>Tour of the welcome screen, online video and music streaming, QR mobile pairing, and seat controls</p>
+        <div class="media-collapse-body" id="media-collapse-body" hidden>
+          <div class="media-collapse-toolbar">
+            <div class="segmented-bar" role="tablist" aria-label="Media format">
+              <button type="button" class="media-mode-btn active" data-media-tab="videos">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+                Video walkthroughs
+                <span class="tab-count">4</span>
+              </button>
+              <button type="button" class="media-mode-btn" data-media-tab="gallery">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+                Photo gallery
+                <span class="tab-count">25</span>
+              </button>
             </div>
           </div>
 
-          <div class="video-card">
-            <video controls preload="metadata" poster="assets/posters/cms-walkthrough.jpg">
-              <source src="assets/videos/cms-walkthrough.mp4" type="video/mp4" />
-            </video>
-            <div class="video-meta">
-              <div class="video-meta-top">
-                <h3>Interactive Cabin Management System tour</h3>
-                <span class="dur-readout">1:29</span>
+          <!-- Pane 1: Videos -->
+          <div id="media-pane-videos">
+            <div class="video-grid">
+              <div class="video-card">
+                <video controls preload="none" poster="assets/posters/ife-walkthrough.jpg">
+                  <source src="assets/videos/ife-walkthrough.mp4" type="video/mp4" />
+                </video>
+                <div class="video-meta">
+                  <div class="video-meta-top">
+                    <h3>Seatback IFE, online media, and phone pairing</h3>
+                    <span class="dur-readout">1:33</span>
+                  </div>
+                  <p>Tour of the welcome screen, online video and music streaming, QR mobile pairing, and seat controls</p>
+                </div>
               </div>
-              <p>Walkthrough of Cabin &amp; PA controls, boarding music, safety video, doors and climate, and water and waste servicing</p>
+
+              <div class="video-card">
+                <video controls preload="none" poster="assets/posters/cms-walkthrough.jpg">
+                  <source src="assets/videos/cms-walkthrough.mp4" type="video/mp4" />
+                </video>
+                <div class="video-meta">
+                  <div class="video-meta-top">
+                    <h3>Interactive Cabin Management System tour</h3>
+                    <span class="dur-readout">1:29</span>
+                  </div>
+                  <p>Walkthrough of Cabin &amp; PA controls, boarding music, safety video, doors and climate, and water and waste servicing</p>
+                </div>
+              </div>
+
+              <div class="video-card">
+                <video controls preload="none" poster="assets/posters/cabin-lighting.jpg">
+                  <source src="assets/videos/cabin-lighting.mp4" type="video/mp4" />
+                </video>
+                <div class="video-meta">
+                  <div class="video-meta-top">
+                    <h3>Dynamic cabin lighting and Starlight ceiling</h3>
+                    <span class="dur-readout">0:42</span>
+                  </div>
+                  <p>Live transitions across bright boarding, sunset amber, cruise twilight, and the overhead Starlight ceiling</p>
+                </div>
+              </div>
+
+              <div class="video-card">
+                <video controls preload="none" poster="assets/posters/business-popout.jpg">
+                  <source src="assets/videos/business-popout.mp4" type="video/mp4" />
+                </video>
+                <div class="video-meta">
+                  <div class="video-meta-top">
+                    <h3>Business Class pop-out monitor deployment</h3>
+                    <span class="dur-readout">0:18</span>
+                  </div>
+                  <p>Close-up capture of the Business Class console monitor swinging out and stowing smoothly</p>
+                </div>
+              </div>
             </div>
           </div>
 
-          <div class="video-card">
-            <video controls preload="metadata" poster="assets/posters/cabin-lighting.jpg">
-              <source src="assets/videos/cabin-lighting.mp4" type="video/mp4" />
-            </video>
-            <div class="video-meta">
-              <div class="video-meta-top">
-                <h3>Dynamic cabin lighting and Starlight ceiling</h3>
-                <span class="dur-readout">0:42</span>
-              </div>
-              <p>Live transitions across bright boarding, sunset amber, cruise twilight, and the overhead Starlight ceiling</p>
+          <!-- Pane 2: Photo Gallery -->
+          <div id="media-pane-gallery" hidden>
+            <div class="segmented-bar" role="tablist" aria-label="Gallery category filter">
+              <button type="button" class="tab-btn active" data-gal-filter="all">All photos</button>
+              <button type="button" class="tab-btn" data-gal-filter="cabin">Cabin &amp; Business Class</button>
+              <button type="button" class="tab-btn" data-gal-filter="cms">CMS &amp; lighting</button>
+              <button type="button" class="tab-btn" data-gal-filter="ife">Seatback IFE</button>
+              <button type="button" class="tab-btn" data-gal-filter="app">NSkyApp &amp; mobile</button>
             </div>
-          </div>
 
-          <div class="video-card">
-            <video controls preload="metadata" poster="assets/posters/business-popout.jpg">
-              <source src="assets/videos/business-popout.mp4" type="video/mp4" />
-            </video>
-            <div class="video-meta">
-              <div class="video-meta-top">
-                <h3>Business Class pop-out monitor deployment</h3>
-                <span class="dur-readout">0:18</span>
-              </div>
-              <p>Close-up capture of the Business Class console monitor swinging out and stowing smoothly</p>
-            </div>
+            <div class="gallery-grid" id="gallery-grid"></div>
           </div>
         </div>
-      </div>
-
-      <!-- Pane 2: Photo Gallery -->
-      <div id="media-pane-gallery" hidden>
-        <div class="segmented-bar" role="tablist" aria-label="Gallery category filter">
-          <button type="button" class="tab-btn active" data-gal-filter="all">All photos</button>
-          <button type="button" class="tab-btn" data-gal-filter="cabin">Cabin &amp; Business Class</button>
-          <button type="button" class="tab-btn" data-gal-filter="cms">CMS &amp; lighting</button>
-          <button type="button" class="tab-btn" data-gal-filter="ife">Seatback IFE</button>
-          <button type="button" class="tab-btn" data-gal-filter="app">NSkyApp &amp; mobile</button>
-        </div>
-
-        <div class="gallery-grid" id="gallery-grid"></div>
       </div>
     </div>
   </section>
 
   <!-- ==================== NSKYAPP IN WINDOWS TRAY: RUNNING VS SWITCHED OFF ==================== -->
-  <section class="section-alt" id="options">
+  <section id="options">
     <div class="container">
       <div class="section-head">
         <div class="avionics-kicker">Operating modes &amp; download</div>
@@ -915,7 +1005,7 @@
   </section>
 
   <!-- ==================== COMMUNITY PROJECT & OPTIONAL SUPPORT ==================== -->
-  <section id="free">
+  <section class="section-alt" id="free">
     <div class="container free-support-grid">
       <div class="free-banner">
         <div class="avionics-kicker">Community project</div>
