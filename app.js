@@ -2,62 +2,62 @@ const CMS_TABS = [
   {
     id: "pa",
     label: "Cabin, IFE & PA",
-    title: "Manage Cabin Audio, Safety Briefings & Passenger Screens",
-    desc: "Control passenger seatback and bulkhead displays directly from the galley touchscreen, play boarding music, run safety briefings, and make crew announcements.",
+    title: "Cabin audio, safety briefings, and passenger screen power",
+    desc: "Control passenger seatback and bulkhead displays from the forward galley terminal, run boarding music and safety briefings, and trigger crew PA announcements",
     img: "assets/images/cms-cabin-pa.jpg",
     bullets: [
-      "Turn all passenger & bulkhead IFE screens ON or OFF in one tap",
-      "Stow all 40 deployed Business Class pop-out screens at once",
-      "Launch or mute the Safety Video or visual Safety Slideshow (Auto at gate or Manual mode)",
-      "Play welcoming Boarding Music (with loop) and 5 predefined Crew PA Announcements",
-      "Realistic Cockpit Door sound isolation (40% open, silent closed) & cockpit ACP PA knob monitoring",
-      "Automatically pauses passenger entertainment during safety briefings & crew PA"
+      "Switch all passenger seatback and bulkhead IFE screens on or off in one tap",
+      "Retract and stow all 40 deployed Business Class pop-out monitors simultaneously",
+      "Launch or mute the safety video or visual safety slideshow in Auto or Manual mode",
+      "Play boarding music with loop control and 5 predefined crew PA announcements",
+      "Cockpit door acoustic attenuation (40% open, 0% closed) with pedestal ACP PA monitoring",
+      "Automatically pauses passenger media while safety briefings or crew PA play"
     ]
   },
   {
     id: "water",
-    label: "Water & Waste",
-    title: "Realistic Potable Water & Waste Tanks Based on Flight Duration",
-    desc: "Track realistic cabin water usage and waste tank accumulation scaled dynamically to your flight time, with instant turnaround ground servicing.",
+    label: "Water & waste",
+    title: "Potable water and waste tanks scaled to flight duration",
+    desc: "Monitor potable water draw and waste tank accumulation scaled to your planned flight time, with one-tap turnaround servicing on the ground",
     img: "assets/images/cms-water-waste.jpg",
     bullets: [
-      "Potable Water consumption & Waste Tank levels progress realistically over your flight duration",
-      "One-tap Ground Service buttons on the ground to Refill Potable Water (100%) and Drain Waste (0%)",
-      "Live Gate-to-Gate high-speed Cabin Wi-Fi status monitor"
+      "Potable water consumption and waste tank levels progress over the duration of the flight",
+      "Ground service controls refill potable water to 100% and drain waste tanks to 0%",
+      "Gate-to-gate cabin Wi-Fi link indicator"
     ]
   },
   {
     id: "doors",
-    label: "Doors & Climate",
-    title: "Live Boeing 777 Doors & 3-Zone Cabin Climate Monitor",
-    desc: "Keep an eye on every cabin door slide status, zone temperature, and class divider from an intuitive overhead diagram.",
+    label: "Doors & climate",
+    title: "Boeing 777 doors and 3-zone cabin climate",
+    desc: "Check every cabin door slide state, zone temperature target, and class divider curtain from an overhead fuselage diagram",
     img: "assets/images/cms-doors-climate.jpg",
     bullets: [
-      "Real-time status for all cabin doors: Armed, Disarmed, or Open",
-      "Forward, Mid & Aft cabin temperature monitoring and airflow control",
-      "Interactive class divider curtain controls and active flight-scene summary"
+      "Live state for all cabin doors (1L–5R): Armed, Disarmed, or Open",
+      "Forward, Mid, and Aft cabin zone temperature readout and trim control",
+      "Class divider curtain controls and active cabin lighting scene summary"
     ]
   },
   {
     id: "pin",
-    label: "Crew PIN Lock",
-    title: "Authorized Crew Terminal & Live Status Summary",
-    desc: "Protect the galley CMS for safety reasons with a 4-digit crew PIN lock screen that still displays live cabin lighting, door status, IFE power, and active services.",
+    label: "Crew PIN lock",
+    title: "PIN-locked terminal with live cabin status summary",
+    desc: "Lock the galley CMS behind a 4-digit crew PIN while keeping active lighting, door status, IFE power, and cabin services readable at a glance",
     img: "assets/images/cms-pinpad.jpg",
     bullets: [
-      "Lock / Off button secures the galley CMS screen after crew adjustments (auto-locks on inactivity)",
-      "Shows live Cabin Lighting, Cabin Doors, Seatback IFE, and Cabin Services status while locked"
+      "Manual Lock / Off control plus automatic inactivity lock after crew adjustments",
+      "Displays live cabin lighting, door states, seatback IFE power, and active services while locked"
     ]
   },
   {
     id: "security",
-    label: "Crew Guide",
-    title: "Built-In Crew Operations Reference Guide",
-    desc: "Includes a built-in step-by-step reference manual right inside the galley panel so every feature is explained in-sim.",
+    label: "Crew guide",
+    title: "In-sim crew operations reference manual",
+    desc: "Consult a built-in reference guide directly on the galley screen explaining every CMS control and status indicator",
     img: "assets/images/cms-crew-guide.jpg",
     bullets: [
-      "Quick-reference guide for Cabin & PA, Light Packages, Doors / Climate, and Maintenance",
-      "Explains status indicator colors, auto-brightness behavior, and media pause timers"
+      "Section-by-section reference for Cabin & PA, lighting scenes, Doors / Climate, and Maintenance",
+      "Documents red and amber indicator thresholds, auto-brightness, and media pause behavior"
     ]
   }
 ];
@@ -65,75 +65,75 @@ const CMS_TABS = [
 const IFE_TABS = [
   {
     id: "home",
-    label: "Home Dashboard",
-    title: "Modern Airline Seatback Home Screen",
-    desc: "Every passenger seat wakes to a crisp welcome screen and opens onto a rich dashboard bringing flight progress, movies, music, news, dining, and games together.",
+    label: "Home dashboard",
+    title: "Airline seatback home dashboard",
+    desc: "Each passenger display wakes from the airline welcome screen into a structured home view combining route progress, media, news, dining, and games",
     img: "assets/images/ife-home-bento.jpg",
     bullets: [
-      "Live origin-to-destination progress bar & arrival weather at a glance",
-      "Quick cards for Featured Cinema, Top Music Playlist, News Today & Quick Games",
-      "Instant access to Inflight Dining, Cabin Wi-Fi & Phone/Tablet QR pairing"
+      "Live origin-to-destination progress bar and arrival weather summary",
+      "Direct entry cards for cinema, music playlists, world news, and seatback games",
+      "One-tap access to inflight dining, cabin Wi-Fi status, and phone or tablet QR pairing"
     ]
   },
   {
     id: "flight",
-    label: "Flight Info & Map",
-    title: "Live Flight Data, Moving Map & Destination Guide",
-    desc: "Powered by live Boeing 777 data and your SimBrief flight plan, passengers can flip through four dedicated flight information pages.",
+    label: "Flight info & map",
+    title: "Flight telemetry, moving map, and destination guide",
+    desc: "Driven by live Boeing 777 telemetry and your SimBrief flight plan across four flight information views",
     img: "assets/images/ife-flight-data.jpg",
     bullets: [
-      "Flight Data: live heading, altitude, ground speed, outside temperature, time flown & remaining",
-      "Interactive Moving Map with live Day/Night solar terminator shadow and SimBrief route",
-      "Flying Over: real-time country & region highlights along your flight path",
-      "Destination Guide: city overview, local time difference, currency & live 4-day weather forecast"
+      "Flight Data: live heading, altitude, ground speed, outside air temperature, time flown, and time remaining",
+      "Moving Map: SimBrief route plotted over a live day-night solar terminator",
+      "Flying Over: real-time country and region callouts along your track",
+      "Destination Guide: local time offset, currency, city overview, and 4-day weather forecast"
     ]
   },
   {
     id: "dest",
-    label: "Bulkhead & Arrival",
-    title: "Cabin Wall Monitors & Rich Destination Briefings",
-    desc: "Cabin bulkhead monitors automatically cycle through live flight progress, maps, and destination guides with photography and local forecasts.",
+    label: "Bulkhead & arrival",
+    title: "Cabin bulkhead monitors and arrival briefings",
+    desc: "Cabin wall monitors cycle automatically through route progress, moving maps, and destination weather briefings",
     img: "assets/images/ife-bulkhead-destination.jpg",
     bullets: [
-      "Dedicated read-only Flight Info cycle on cabin bulkhead displays",
-      "Automatic city photography, local currency, time zone offset & multi-day forecast",
-      "Adapts dynamically to diversions or return-to-origin scenarios"
+      "Hands-free Flight Info rotation formatted for cabin bulkhead displays",
+      "Destination photography, currency, time zone offset, and multi-day forecast",
+      "Updates automatically during diversions or return-to-origin flights"
     ]
   },
   {
     id: "news",
-    label: "Live World News",
-    title: "Stay Up to Date at 38,000 Feet",
-    desc: "Read live headlines and featured stories right on the seatback screen across six curated categories.",
+    label: "World news",
+    title: "Live news reader at cruise altitude",
+    desc: "Browse live headlines and full articles on the seatback display across six editorial desks",
     img: "assets/images/ife-world-news.jpg",
     bullets: [
-      "Categories for Daily Brief, World, Business & Economy, Science & Tech, Health & Sport",
-      "Includes Today's Featured Article, Most Read stories, and On This Day in history",
-      "Clean, readable full-article view tailored for seatback screens"
+      "Desks for Daily Brief, World, Business & Economy, Science & Tech, Health, and Sport",
+      "Includes featured lead story, most-read list, and historical notes",
+      "Typeset article reader tuned for seatback viewing distance"
     ]
   },
   {
     id: "games",
-    label: "8 In-Flight Games",
-    title: "Built-In Seatback Arcade & Brain Teasers",
-    desc: "Pass long oceanic crossings with eight responsive touch games built directly into the seatback screen, with no external app needed.",
+    label: "8 games",
+    title: "Eight built-in touch games",
+    desc: "Pass long oceanic sectors with eight touch games running natively on the seatback display",
     img: "assets/images/ife-games.jpg",
     bullets: [
-      "Flight Wordle (5-letter aviation word puzzle) & 10-question Aviation Quiz",
-      "2048 tile puzzle & Storm-Cell Minesweeper",
-      "Connect Four & Tic-Tac-Toe against the computer, plus Memory pairs & Aviation Hangman"
+      "Flight Wordle (5-letter aviation word puzzle) and 10-question Aviation Quiz",
+      "2048 number puzzle and Storm-Cell Minesweeper",
+      "Connect Four, Tic-Tac-Toe, Memory pairs, and Aviation Hangman"
     ]
   },
   {
     id: "onboard",
-    label: "Dining & Our 777",
-    title: "Onboard Menu & Boeing 777 Encyclopedia",
-    desc: "Explore onboard meal and drink menus, send service requests to cabin crew, and read the engineering story of your Boeing 777.",
+    label: "Dining & 777 specs",
+    title: "Inflight dining menu and Boeing 777 reference",
+    desc: "Browse meal and beverage courses, send cabin service requests, and read variant-specific Boeing 777 specifications",
     img: "assets/images/ife-aircraft.jpg",
     bullets: [
-      "Automatically adapts specifications and history to the Boeing 777 variant you are flying",
-      "Browse Main Courses, Beverages & Snacks and send requests to cabin crew",
-      "Seat controls for Reading Light, Flight Attendant Call, Auto Brightness & Volume"
+      "Adapts airframe dimensions and engine data to the active Boeing 777 variant",
+      "Main courses, beverages, and snacks with crew request dispatch",
+      "Quick controls for seat reading light, flight attendant call, auto-brightness, and volume"
     ]
   }
 ];
@@ -142,100 +142,100 @@ const LIGHT_THEMES = [
   {
     id: "starlight",
     img: "assets/images/econ-starlight-wide.jpg",
-    caption: "Starlight - Customizable in CMS to Auto (Cruise & Night), Always On, or Off"
+    caption: "Starlight ceiling — configurable in CMS to Auto (cruise and night), Always On, or Off"
   },
   {
     id: "midnight",
     img: "assets/images/lighting-midnight-twilight.jpg",
-    caption: "Theme 1: Midnight Twilight - Deep royal indigo & soft violet cruise mood with Starlight ceiling"
+    caption: "Midnight Twilight — deep indigo and muted violet cruise wash with Starlight ceiling"
   },
   {
     id: "sunset",
     img: "assets/images/lighting-golden-sunset.jpg",
-    caption: "Theme 2: Golden Sunset - Warm amber & sunset glow across the cabin with Starlight ceiling"
+    caption: "Golden Sunset — warm amber sidewall illumination with Starlight ceiling"
   },
   {
     id: "pacific",
     img: "assets/images/lighting-pacific-dusk.jpg",
-    caption: "Theme 3: Pacific Dusk - Horizon cyan-teal & soft gold ambiance across the cabin"
+    caption: "Pacific Dusk — horizon teal and warm gold wash across the cabin"
   }
 ];
 
 const CMS_NOTIF_SHOTS = [
   {
     id: "doors-red",
-    label: "Red Dot · Doors Open",
+    label: "Red · Doors open",
     src: "assets/images/cms-notif-doors-red.jpg",
-    caption: "Red Critical Dot on Doors / Climate when cabin doors (1L, 2L, 4R) are open + Yellow Dot on Cabin & PA while Boarding Music plays"
+    caption: "Red critical indicator on Doors / Climate while doors 1L, 2L, and 4R are open, paired with an amber Cabin & PA dot during boarding music"
   },
   {
     id: "dot-yellow",
-    label: "Yellow Dot · Active Audio",
+    label: "Amber · Active audio",
     src: "assets/images/cms-notif-dot-yellow.jpg",
-    caption: "Yellow Warning / Active Dot on Cabin & PA whenever Boarding Music, Safety Briefing, or a Crew PA is playing"
+    caption: "Amber active-service indicator on Cabin & PA while boarding music, safety briefing, or crew PA is playing"
   },
   {
     id: "wake-yellow",
-    label: "Standby · Yellow Bar",
+    label: "Standby · Amber bar",
     src: "assets/images/cms-notif-wake-yellow.jpg",
-    caption: "Standby Screen - Glowing Yellow wake bar indicates an active cabin service or maintenance warning while locked"
+    caption: "Standby screen — amber wake bar signals an active cabin service or maintenance threshold while the panel sleeps"
   },
   {
     id: "pin-yellow",
-    label: "PIN Lock · Yellow Status",
+    label: "PIN lock · Amber",
     src: "assets/images/cms-notif-pin-yellow.jpg",
-    caption: "Crew PIN Lock Screen - Shows active Boarding Music / PA / Safety status in yellow without needing to unlock"
+    caption: "Crew PIN lock screen — displays active boarding music, PA, or safety briefing state without unlocking"
   },
   {
     id: "wake-both",
-    label: "Standby · Red + Yellow",
+    label: "Standby · Red + amber",
     src: "assets/images/cms-notif-wake-both.jpg",
-    caption: "Standby Screen - Red-to-Yellow gradient wake bar alerts crew that both a Critical Red item and Yellow item are active"
+    caption: "Standby screen — split red-amber wake bar indicates both a critical alert and an active service simultaneously"
   },
   {
     id: "pin-both",
-    label: "PIN Lock · Red + Yellow",
+    label: "PIN lock · Red + amber",
     src: "assets/images/cms-notif-pin-both.jpg",
-    caption: "Crew PIN Lock Screen - Displays Red critical open doors (1L, 2L, 4R OPEN) alongside Yellow active service at a glance"
+    caption: "Crew PIN lock screen — lists critical open doors (1L, 2L, 4R) in red alongside active amber service state"
   }
 ];
 
 const MOBILE_SHOTS = [
-  { src: "assets/images/mobile-simmer-flight.jpg", label: "Flight Simmer Mode", title: "Mobile Flight Simmer Mode - SID/STAR, Runways, METAR & Flight Profile" },
-  { src: "assets/images/mobile-mode-switch.jpg", label: "2 Modes & Themes", title: "Mobile Settings - Switch Between Passengers & Flight Simmers + Dark/Bright Theme" },
-  { src: "assets/images/mobile-pax-flight.jpg", label: "Passenger Flight Info", title: "Mobile Passenger Mode - Route Progress, Local Times & Live Telemetry" },
-  { src: "assets/images/mobile-dark-map.jpg", label: "Live Dark Map", title: "Mobile Interactive Dark Terrain Map with Live Aircraft Tracking" },
-  { src: "assets/images/mobile-light-map.jpg", label: "Bright Route Map", title: "Mobile Bright Theme - Full Origin-to-Destination Route Map" },
-  { src: "assets/images/mobile-dining.jpg", label: "Onboard Dining", title: "Mobile Onboard Dining & Drinks - Order Meals From Your Phone" },
-  { src: "assets/images/mobile-entertainment.jpg", label: "Movies, Games & News", title: "Mobile Entertainment Hub - Watch Movies, Play Games & Read News" }
+  { src: "assets/images/mobile-simmer-flight.jpg", label: "Flight Simmer Mode", title: "Flight Simmer Mode — SID/STAR, runways, METAR, and flight profile" },
+  { src: "assets/images/mobile-mode-switch.jpg", label: "Modes & themes", title: "Mobile settings — switch between Passenger and Flight Simmer modes plus dark or light theme" },
+  { src: "assets/images/mobile-pax-flight.jpg", label: "Passenger flight info", title: "Passenger Mode — route progress, local times, and live telemetry" },
+  { src: "assets/images/mobile-dark-map.jpg", label: "Dark route map", title: "Interactive dark terrain map with live aircraft position" },
+  { src: "assets/images/mobile-light-map.jpg", label: "Light route map", title: "Light theme — full origin-to-destination route map" },
+  { src: "assets/images/mobile-dining.jpg", label: "Inflight dining", title: "Inflight dining and drinks — browse and order from your phone" },
+  { src: "assets/images/mobile-entertainment.jpg", label: "Media, games & news", title: "Mobile entertainment hub — movies, music, games, and live news" }
 ];
 
 const GALLERY_ITEMS = [
-  { cat: "cabin", src: "assets/images/biz-popout-closeup.jpg", title: "Business Class Pop-Out Screen Deployed (Seat 7A)" },
-  { cat: "cabin", src: "assets/images/biz-suite-dual.jpg", title: "Business Class Suite - Pop-Out Screen & Movie Catalog" },
-  { cat: "cabin", src: "assets/images/biz-popout-compartment.jpg", title: "Business Class Pop-Out Monitor Compartment" },
-  { cat: "cabin", src: "assets/images/biz-cabin-wide.jpg", title: "Business Class Cabin with Active Pop-Out Monitors" },
-  { cat: "cabin", src: "assets/images/econ-starlight-wide.jpg", title: "Economy Cabin under Starlight Ceiling" },
-  { cat: "cabin", src: "assets/images/econ-sunset-wide.jpg", title: "Economy Cabin in Warm Sunset Lighting" },
-  { cat: "cms", src: "assets/images/cms-cabin-pa-purple.jpg", title: "Galley CMS & Starlight Cabin Overview" },
-  { cat: "cms", src: "assets/images/pa-knob-sound.jpg", title: "Cockpit ACP PA Receiver Knob - Monitor Cabin PA, Boarding Music & Media from the Flight Deck" },
-  { cat: "cms", src: "assets/images/cms-lockscreen.jpg", title: "CMS - Purser Station Touch Lock Screen" },
-  { cat: "cms", src: "assets/images/cms-doors-climate.jpg", title: "CMS - Live 777 Doors Status & 3-Zone Cabin Climate" },
-  { cat: "cms", src: "assets/images/cms-water-waste.jpg", title: "CMS - Realistic Potable Water & Waste Tanks + Ground Servicing" },
-  { cat: "cms", src: "assets/images/cms-notif-doors-red.jpg", title: "CMS Alert - Red Critical Open Doors & Yellow Service Dot" },
-  { cat: "cms", src: "assets/images/cms-notif-wake-both.jpg", title: "CMS Standby - Red-to-Yellow Combined Alert Wake Bar" },
-  { cat: "ife", src: "assets/images/ife-home-bento.jpg", title: "Seatback IFE - Home Bento Dashboard" },
-  { cat: "ife", src: "assets/images/ife-flight-data.jpg", title: "Seatback IFE - Live Flight Data & Telemetry" },
-  { cat: "ife", src: "assets/images/ife-bulkhead-destination.jpg", title: "Bulkhead Monitor - Destination Guide & Live Weather" },
-  { cat: "ife", src: "assets/images/ife-bulkhead-flight.jpg", title: "Bulkhead Monitor - Live Flight Data" },
-  { cat: "ife", src: "assets/images/ife-world-news.jpg", title: "Seatback IFE - Live World News" },
-  { cat: "ife", src: "assets/images/ife-games.jpg", title: "Seatback IFE - 8 Built-In In-Flight Games" },
-  { cat: "ife", src: "assets/images/ife-settings.jpg", title: "Seatback IFE - Settings, Reading Light & Attendant Call" },
-  { cat: "ife", src: "assets/images/ife-simmer-mode.jpg", title: "Seatback IFE - Flight Simmer Mode & SimBrief Sync" },
-  { cat: "app", src: "assets/images/nskyapp-airlines.jpg", title: "NSkyApp - Per-Airline Logo, Theme Color, Safety Video & PA Audio" },
-  { cat: "app", src: "assets/images/nskyapp-library.jpg", title: "NSkyApp - Drag-and-Drop Local Movies & Music Library" },
-  { cat: "app", src: "assets/images/nskyapp-settings.jpg", title: "NSkyApp - Safety Briefing Controls, Mod Repair & Mobile QR" },
-  { cat: "app", src: "assets/images/mobile-simmer-flight.jpg", title: "Mobile Companion - Flight Simmer Mode" }
+  { cat: "cabin", src: "assets/images/biz-popout-closeup.jpg", title: "Business Class pop-out monitor deployed at seat 7A" },
+  { cat: "cabin", src: "assets/images/biz-suite-dual.jpg", title: "Business Class suite — deployed screen and movie catalog" },
+  { cat: "cabin", src: "assets/images/biz-popout-compartment.jpg", title: "Business Class monitor side console compartment" },
+  { cat: "cabin", src: "assets/images/biz-cabin-wide.jpg", title: "Business Class cabin with active pop-out monitors" },
+  { cat: "cabin", src: "assets/images/econ-starlight-wide.jpg", title: "Economy cabin under Starlight ceiling" },
+  { cat: "cabin", src: "assets/images/econ-sunset-wide.jpg", title: "Economy cabin in Golden Sunset lighting" },
+  { cat: "cms", src: "assets/images/cms-cabin-pa-purple.jpg", title: "Forward galley CMS and Starlight cabin overview" },
+  { cat: "cms", src: "assets/images/pa-knob-sound.jpg", title: "Cockpit ACP PA receiver knob — monitor cabin PA and media from the flight deck" },
+  { cat: "cms", src: "assets/images/cms-lockscreen.jpg", title: "CMS — purser station standby screen" },
+  { cat: "cms", src: "assets/images/cms-doors-climate.jpg", title: "CMS — live Boeing 777 door states and 3-zone cabin climate" },
+  { cat: "cms", src: "assets/images/cms-water-waste.jpg", title: "CMS — potable water and waste tanks with ground servicing" },
+  { cat: "cms", src: "assets/images/cms-notif-doors-red.jpg", title: "CMS alert — red critical open doors and amber service dot" },
+  { cat: "cms", src: "assets/images/cms-notif-wake-both.jpg", title: "CMS standby — combined red and amber alert wake bar" },
+  { cat: "ife", src: "assets/images/ife-home-bento.jpg", title: "Seatback IFE — passenger home dashboard" },
+  { cat: "ife", src: "assets/images/ife-flight-data.jpg", title: "Seatback IFE — live flight data and telemetry" },
+  { cat: "ife", src: "assets/images/ife-bulkhead-destination.jpg", title: "Bulkhead monitor — destination guide and forecast" },
+  { cat: "ife", src: "assets/images/ife-bulkhead-flight.jpg", title: "Bulkhead monitor — live flight telemetry" },
+  { cat: "ife", src: "assets/images/ife-world-news.jpg", title: "Seatback IFE — live world news reader" },
+  { cat: "ife", src: "assets/images/ife-games.jpg", title: "Seatback IFE — 8 built-in touch games" },
+  { cat: "ife", src: "assets/images/ife-settings.jpg", title: "Seatback IFE — reading light, attendant call, and display settings" },
+  { cat: "ife", src: "assets/images/ife-simmer-mode.jpg", title: "Seatback IFE — Flight Simmer Mode and SimBrief sync" },
+  { cat: "app", src: "assets/images/nskyapp-airlines.jpg", title: "NSkyApp — per-airline logo, accent color, safety video, and PA audio" },
+  { cat: "app", src: "assets/images/nskyapp-library.jpg", title: "NSkyApp — drag-and-drop local movies and music library" },
+  { cat: "app", src: "assets/images/nskyapp-settings.jpg", title: "NSkyApp — safety briefing rules, package repair, and mobile QR" },
+  { cat: "app", src: "assets/images/mobile-simmer-flight.jpg", title: "Mobile companion — Flight Simmer Mode" }
 ];
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -246,6 +246,7 @@ document.addEventListener("DOMContentLoaded", () => {
   window.addEventListener("scroll", () => {
     navbar.classList.toggle("scrolled", window.scrollY > 24);
   }, { passive: true });
+
   if (navToggle && navLinks) {
     const closeMenu = () => {
       navLinks.classList.remove("open");
@@ -262,6 +263,22 @@ document.addEventListener("DOMContentLoaded", () => {
     document.addEventListener("click", (e) => {
       if (navLinks.classList.contains("open") && !navbar.contains(e.target)) {
         closeMenu();
+      }
+    });
+  }
+
+  // Keyboard activation helper for zoomable non-button frames
+  function bindZoomable(el, handler) {
+    if (!el) return;
+    if (el.tagName !== "BUTTON" && !el.hasAttribute("tabindex")) {
+      el.setAttribute("tabindex", "0");
+      el.setAttribute("role", "button");
+    }
+    el.addEventListener("click", handler);
+    el.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        handler();
       }
     });
   }
@@ -304,7 +321,7 @@ document.addEventListener("DOMContentLoaded", () => {
     if (e.key === "ArrowRight") stepLightbox(1);
   });
 
-  // Touch swipe support inside Lightbox for phones & tablets
+  // Touch swipe support inside Lightbox
   let touchStartX = 0;
   let touchStartY = 0;
   lb.addEventListener("touchstart", (e) => {
@@ -321,9 +338,9 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   }, { passive: true });
 
-  // Bind any data-zoom elements
+  // Bind any static data-zoom elements
   document.querySelectorAll("[data-zoom]").forEach((el) => {
-    el.addEventListener("click", () => {
+    bindZoomable(el, () => {
       openLightbox(el.getAttribute("data-zoom"), el.getAttribute("data-title") || "");
     });
   });
@@ -341,9 +358,11 @@ document.addEventListener("DOMContentLoaded", () => {
     let current = tabs[0];
     function selectTab(t) {
       current = t;
-      bar.querySelectorAll(".tab-btn").forEach((b) =>
-        b.classList.toggle("active", b.dataset.id === t.id)
-      );
+      bar.querySelectorAll(".tab-btn").forEach((b) => {
+        const active = b.dataset.id === t.id;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-selected", active ? "true" : "false");
+      });
       img.src = t.img;
       img.alt = t.title;
       title.textContent = t.title;
@@ -359,14 +378,16 @@ document.addEventListener("DOMContentLoaded", () => {
     tabs.forEach((t, idx) => {
       const btn = document.createElement("button");
       btn.type = "button";
+      btn.role = "tab";
       btn.className = "tab-btn" + (idx === 0 ? " active" : "");
       btn.dataset.id = t.id;
+      btn.setAttribute("aria-selected", idx === 0 ? "true" : "false");
       btn.textContent = t.label;
       btn.addEventListener("click", () => selectTab(t));
       bar.appendChild(btn);
     });
 
-    wrap.addEventListener("click", () => {
+    bindZoomable(wrap, () => {
       openLightbox(
         current.img,
         current.title,
@@ -393,15 +414,13 @@ document.addEventListener("DOMContentLoaded", () => {
       themeImg.src = found.img;
     });
   });
-  if (themeWrap) {
-    themeWrap.addEventListener("click", () => {
-      openLightbox(
-        activeTheme.img,
-        activeTheme.caption,
-        LIGHT_THEMES.map((t) => ({ src: t.img, title: t.caption }))
-      );
-    });
-  }
+  bindZoomable(themeWrap, () => {
+    openLightbox(
+      activeTheme.img,
+      activeTheme.caption,
+      LIGHT_THEMES.map((t) => ({ src: t.img, title: t.caption }))
+    );
+  });
 
   // CMS Notification Interactive Viewer
   const notifPills = document.getElementById("cms-notif-pills");
@@ -412,9 +431,11 @@ document.addEventListener("DOMContentLoaded", () => {
     let curNotif = CMS_NOTIF_SHOTS[0];
     const selectNotif = (item) => {
       curNotif = item;
-      notifPills.querySelectorAll(".notif-pill-btn").forEach((b) =>
-        b.classList.toggle("active", b.dataset.id === item.id)
-      );
+      notifPills.querySelectorAll(".notif-pill-btn").forEach((b) => {
+        const active = b.dataset.id === item.id;
+        b.classList.toggle("active", active);
+        b.setAttribute("aria-selected", active ? "true" : "false");
+      });
       notifImg.src = item.src;
       notifImg.alt = item.caption;
       if (notifCap) notifCap.textContent = item.caption;
@@ -422,21 +443,21 @@ document.addEventListener("DOMContentLoaded", () => {
     CMS_NOTIF_SHOTS.forEach((item, i) => {
       const btn = document.createElement("button");
       btn.type = "button";
+      btn.role = "tab";
       btn.className = "notif-pill-btn" + (i === 0 ? " active" : "");
       btn.dataset.id = item.id;
+      btn.setAttribute("aria-selected", i === 0 ? "true" : "false");
       btn.textContent = item.label;
       btn.addEventListener("click", () => selectNotif(item));
       notifPills.appendChild(btn);
     });
-    if (notifWrap) {
-      notifWrap.addEventListener("click", () => {
-        openLightbox(
-          curNotif.src,
-          curNotif.caption,
-          CMS_NOTIF_SHOTS.map((x) => ({ src: x.src, title: x.caption }))
-        );
-      });
-    }
+    bindZoomable(notifWrap, () => {
+      openLightbox(
+        curNotif.src,
+        curNotif.caption,
+        CMS_NOTIF_SHOTS.map((x) => ({ src: x.src, title: x.caption }))
+      );
+    });
     selectNotif(CMS_NOTIF_SHOTS[0]);
   }
 
@@ -448,7 +469,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const card = document.createElement("div");
       card.className = "phone-shot";
       card.innerHTML = `<img src="${m.src}" alt="${m.title}" loading="lazy"><div class="phone-shot-lbl">${m.label}</div>`;
-      card.addEventListener("click", () => openLightbox(m.src, m.title, phoneLbList));
+      bindZoomable(card, () => openLightbox(m.src, m.title, phoneLbList));
       phoneStrip.appendChild(card);
     });
   }
@@ -464,7 +485,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const card = document.createElement("div");
       card.className = "gallery-item";
       card.innerHTML = `<img src="${item.src}" alt="${item.title}" loading="lazy"><div class="gallery-cap">${item.title}</div>`;
-      card.addEventListener("click", () => openLightbox(item.src, item.title, listForLb));
+      bindZoomable(card, () => openLightbox(item.src, item.title, listForLb));
       galGrid.appendChild(card);
     });
   }
@@ -477,7 +498,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderGallery("all");
 
   // Pause other showcase videos when one starts playing
-  const showcaseVids = document.querySelectorAll(".video-card video, .cms-video-showcase video");
+  const showcaseVids = document.querySelectorAll(".video-card video, .cms-video-grid video");
   showcaseVids.forEach((v) => {
     v.addEventListener("play", () => {
       showcaseVids.forEach((other) => {
@@ -491,9 +512,13 @@ document.addEventListener("DOMContentLoaded", () => {
   const paneVideos = document.getElementById("media-pane-videos");
   const paneGallery = document.getElementById("media-pane-gallery");
   function setMediaTab(tab) {
-    mediaModeBtns.forEach((b) => b.classList.toggle("active", b.getAttribute("data-media-tab") === tab));
-    if (paneVideos) paneVideos.style.display = tab === "videos" ? "block" : "none";
-    if (paneGallery) paneGallery.style.display = tab === "gallery" ? "block" : "none";
+    mediaModeBtns.forEach((b) => {
+      const active = b.getAttribute("data-media-tab") === tab;
+      b.classList.toggle("active", active);
+      b.setAttribute("aria-selected", active ? "true" : "false");
+    });
+    if (paneVideos) paneVideos.hidden = tab !== "videos";
+    if (paneGallery) paneGallery.hidden = tab !== "gallery";
     if (tab !== "videos") {
       showcaseVids.forEach((v) => { if (!v.paused) v.pause(); });
     }
@@ -505,7 +530,7 @@ document.addEventListener("DOMContentLoaded", () => {
     link.addEventListener("click", () => setMediaTab("videos"));
   });
 
-  // Session-aware Visit Head Count (increments once per real live browser session; local preview only reads)
+  // Session-aware Visit Head Count
   const visitEl = document.getElementById("visit-count");
   if (visitEl) {
     const isLiveWeb = location.protocol.startsWith("http") && location.hostname !== "localhost" && location.hostname !== "127.0.0.1";

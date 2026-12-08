@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>NSky</title>
-  <meta name="description" content="NSky brings your PMDG 777 cabin to life in MSFS 2024, featuring pop-out Business Class screens, an interactive Cabin Management System, dynamic 3-theme lighting &amp; Starlight ceiling, gate-to-gate online video &amp; music, and a dual-mode mobile companion. 100% Free." />
+  <title>NSky - Mods MSFS</title>
+  <meta name="description" content="NSky adds an interactive long-haul cabin to the PMDG 777 in MSFS 2024: deployable Business Class pop-out monitors, a galley Cabin Management System, dynamic cabin lighting with Starlight ceiling, gate-to-gate media, and phone or tablet pairing." />
   <link rel="icon" type="image/png" href="assets/images/nsky_icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -17,41 +17,45 @@
   <header class="navbar" id="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand">
-        <img src="assets/images/nsky_icon.png" alt="NSky Logo" class="brand-logo" />
-        <span class="brand-text">
-          <span class="brand-name">NSky</span>
-        </span>
+        <img src="assets/images/nsky_icon.png" alt="NSky mark" class="brand-logo" width="28" height="28" />
+        <span class="brand-name">NSky</span>
+        <span class="brand-tag">Mods & Utilities · MSFS 2024</span>
       </a>
 
-      <nav class="nav-links" id="nav-links">
+      <nav class="nav-links" id="nav-links" aria-label="Primary">
         <a href="#cms">Cabin &amp; CMS</a>
         <a href="#ife">Seatback IFE</a>
         <a href="#mobile">Mobile</a>
-        <a href="#media">Videos &amp; Gallery</a>
+        <a href="#media">Videos &amp; gallery</a>
         <a href="#options">Download</a>
         <div class="nav-mobile-actions">
-          <a href="#options" class="btn btn-primary" style="width:100%;justify-content:center;padding:11px 16px;">&#11015; 100% Free Download</a>
-          <a href="https://discord.gg/M6kJkC5g72" target="_blank" rel="noopener noreferrer" class="btn btn-discord" style="width:100%;justify-content:center;padding:11px 16px;">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/></svg>
-            Join Discord
+          <a href="#options" class="btn btn-primary">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download free
           </a>
-          <a href="https://buymeacoffee.com/projectnsky" target="_blank" rel="noopener noreferrer" class="btn btn-bmc" style="width:100%;justify-content:center;padding:11px 16px;">&#9749; Buy Me a Coffee</a>
+          <a href="https://discord.gg/M6kJkC5g72" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Discord community
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+          <a href="#free" class="btn btn-secondary">Support the project</a>
         </div>
       </nav>
 
       <div class="nav-right-actions">
-        <a href="https://discord.gg/M6kJkC5g72" target="_blank" rel="noopener noreferrer" class="discord-nav-btn" aria-label="Join Discord">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/></svg>
-          <span class="discord-nav-txt">Discord</span>
+        <a href="https://discord.gg/M6kJkC5g72" target="_blank" rel="noopener noreferrer" class="nav-quiet-link">Discord</a>
+        <a href="#free" class="nav-quiet-link">Support</a>
+        <a href="#options" class="nav-cta">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download
         </a>
-        <a href="https://buymeacoffee.com/projectnsky" target="_blank" rel="noopener noreferrer" class="bmc-nav-btn">&#9749; <span class="bmc-nav-txt">Buy Me a Coffee</span></a>
-        <a href="#options" class="nav-cta">100% Free</a>
-        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu" aria-expanded="false">&#9776;</button>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
+        </button>
       </div>
     </div>
   </header>
 
-  <!-- ==================== HERO ==================== -->
+  <!-- ==================== HERO (SCENE) ==================== -->
   <section class="hero" id="top">
     <div class="hero-media">
       <video autoplay muted loop playsinline poster="assets/posters/hero-cabin.jpg">
@@ -60,71 +64,76 @@
       <div class="hero-scrim"></div>
     </div>
 
-    <div class="container hero-grid">
+    <div class="container hero-main">
       <div class="hero-content">
-        <div class="eyebrow-badge">
-          <span class="eyebrow-dot"></span>
-          FOR PMDG 777 · MSFS 2024 · 100% FREE
+        <div class="avionics-kicker">
+          <span class="status-dot"></span>
+          <span>PMDG 777-200ER &amp; 777-300ER · MSFS 2024</span>
         </div>
 
-        <h1>
-          Bring Your PMDG 777 <br />
-          <span class="grad">Cabin to Life.</span>
-        </h1>
+        <h1>A working long-haul cabin for the PMDG 777</h1>
 
         <p class="hero-lead">
-          Experience a fully interactive long-haul cabin in Microsoft Flight Simulator 2024, featuring deployable Business Class pop-out monitors, a galley Cabin Management System (CMS), dynamic 3-theme mood lighting with Starlight ceiling, gate-to-gate online video &amp; music, and live Phone &amp; Tablet connectivity.
+          Deploy Business Class pop-out monitors, operate the galley Cabin Management System, stream gate-to-gate video and music, and pair your phone or tablet over local Wi-Fi
         </p>
 
         <div class="hero-actions">
-          <a href="#options" class="btn btn-primary">&#11015; Free Download</a>
-          <a href="https://discord.gg/M6kJkC5g72" target="_blank" rel="noopener noreferrer" class="btn btn-discord">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/></svg>
-            Join Discord
+          <a href="#options" class="btn btn-primary">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download free
           </a>
-        </div>
-
-        <div class="hero-stats">
-          <div class="stat-pill">
-            <div class="stat-val">PMDG 777</div>
-            <div class="stat-lbl">Full Cabin &amp; Galley Integration</div>
-          </div>
-          <div class="stat-pill">
-            <div class="stat-val">~25-45 MB VRAM</div>
-            <div class="stat-lbl">Ultra-Light Performance</div>
-          </div>
-          <div class="stat-pill">
-            <div class="stat-val">Gate-to-Gate Media</div>
-            <div class="stat-lbl">Online Video, Online Music &amp; Local PC media contents</div>
-          </div>
-          <div class="stat-pill">
-            <div class="stat-val">100% Free</div>
-            <div class="stat-lbl">Free for All Flight Simmers</div>
-          </div>
-        </div>
-
-        <div class="compat-note">
-          <span>&#9992;</span>
-          <span><strong>Aircraft Compatibility:</strong> Currently supports the <strong>PMDG 777-200ER</strong> &amp; <strong>PMDG 777-300ER</strong> (MSFS 2024). The <strong>PMDG 772LR</strong> version is still in process.</span>
+          <a href="https://discord.gg/M6kJkC5g72" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Join Discord
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
         </div>
       </div>
 
-      <!-- Top Buy Me a Coffee QR + Link Card -->
-      <aside class="bmc-hero-card">
-        <div class="bmc-hero-meta">
-          <div class="bmc-hero-tag">Support the Mod</div>
-          <div class="bmc-hero-title">Buy Me a Coffee</div>
-          <a href="https://buymeacoffee.com/projectnsky" target="_blank" rel="noopener noreferrer" class="bmc-link-pill bmc-pill-mobile">
-            &#9749; buymeacoffee.com/projectnsky
-          </a>
+      <aside class="support-card hero-support-card" aria-label="Optional project support">
+        <div>
+          <div class="avionics-kicker">Optional support</div>
+          <h3>Support future updates</h3>
+          <p>If NSky adds to your long-haul flights, you can buy the developer a coffee to help fund ongoing airframe support.</p>
         </div>
-        <div class="bmc-qr-box" data-zoom="assets/images/buymeacoffee-qr.jpg" data-title="Scan to support ProjectNSky - buymeacoffee.com/projectnsky">
-          <img src="assets/images/buymeacoffee-qr.jpg" alt="Buy Me a Coffee QR Code" />
+
+        <div class="support-qr-row">
+          <div class="bmc-qr-large" data-zoom="assets/images/buymeacoffee-qr.jpg" data-title="Scan to support ProjectNSky — buymeacoffee.com/projectnsky">
+            <img src="assets/images/buymeacoffee-qr.jpg" alt="Buy Me a Coffee QR code" />
+          </div>
+          <div class="support-qr-meta">
+            <span class="support-qr-caption">Scan QR or open link</span>
+            <a href="https://buymeacoffee.com/projectnsky" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Buy Me a Coffee
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
         </div>
-        <a href="https://buymeacoffee.com/projectnsky" target="_blank" rel="noopener noreferrer" class="bmc-link-pill bmc-pill-desktop">
-          &#9749; buymeacoffee.com/projectnsky
-        </a>
       </aside>
+    </div>
+
+    <div class="container hero-telemetry-wrap">
+      <div class="hero-telemetry" aria-label="Cabin technical specifications">
+        <div class="telemetry-cell">
+          <div class="telemetry-lbl">Supported airframes</div>
+          <div class="telemetry-val">777-200ER · 777-300ER</div>
+          <div class="telemetry-sub">772LR package in progress</div>
+        </div>
+        <div class="telemetry-cell">
+          <div class="telemetry-lbl">Active GPU memory</div>
+          <div class="telemetry-val"><span class="accent-num">25–45 MB</span> VRAM</div>
+          <div class="telemetry-sub">All cabin &amp; galley displays active</div>
+        </div>
+        <div class="telemetry-cell">
+          <div class="telemetry-lbl">Gate-to-gate media</div>
+          <div class="telemetry-val">Online &amp; local HD</div>
+          <div class="telemetry-sub">Streaming plus local MP4, MKV &amp; FLAC</div>
+        </div>
+        <div class="telemetry-cell">
+          <div class="telemetry-lbl">Distribution</div>
+          <div class="telemetry-val">Freeware add-on</div>
+          <div class="telemetry-sub">21.8 MB Windows installer</div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -132,58 +141,64 @@
   <section id="overview">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Complete Cabin Ecosystem</span>
-        <h2>Designed for Both Immersion &amp; Smooth Cockpit FPS</h2>
-        <p>Every screen, light, announcement, and system in the cabin works together seamlessly from boarding at the gate to touchdown.</p>
+        <div class="avionics-kicker">Cabin architecture</div>
+        <h2>Built for cabin immersion without hurting cockpit frame rates</h2>
+        <p>Every seatback display, galley panel, PA announcement, and cabin lighting scene stays synchronized from gate boarding to touchdown</p>
       </div>
 
       <div class="pillars-grid">
-        <div class="pillar-card">
-          <div class="pillar-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="12" rx="2"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg>
+        <div class="pillar-card pillar-wide">
+          <div class="pillar-top">
+            <span class="pillar-idx">01 · Business cabin</span>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg>
           </div>
-          <h3>Pop-Out Business Class Screens</h3>
-          <p>Deploy individual in-seat monitors in Business Class and stow all 40 deployed screens in one tap right from the galley CMS.</p>
+          <h3>Pop-out Business Class monitors</h3>
+          <p>Swing individual monitors out from their side consoles in Business Class, then stow all 40 deployed screens at once from the galley CMS before landing</p>
+        </div>
+
+        <div class="pillar-card pillar-wide">
+          <div class="pillar-top">
+            <span class="pillar-idx">02 · Forward galley</span>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="7" y1="8" x2="17" y2="8"/><line x1="7" y1="12" x2="13" y2="12"/><line x1="7" y1="16" x2="15" y2="16"/></svg>
+          </div>
+          <h3>Interactive galley CMS</h3>
+          <p>Control passenger IFE power, boarding music, safety video or slideshow briefings, crew PA announcements, doors, 3-zone climate, and potable water and waste tanks</p>
         </div>
 
         <div class="pillar-card">
-          <div class="pillar-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="M7 8h10M7 12h6M7 16h8"/></svg>
+          <div class="pillar-top">
+            <span class="pillar-idx">03 · Cabin lighting</span>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
           </div>
-          <h3>Interactive Galley CMS</h3>
-          <p>Manage passenger IFE power, Boarding Music, Safety Video or Slideshow, predefined Crew PA Announcements, Doors, Climate, and realistic Water &amp; Waste tanks.</p>
+          <h3>3 lighting themes &amp; Starlight</h3>
+          <p>Three cabin lighting presets adapt across flight phases alongside an overhead Starlight ceiling with Auto, On, and Off modes</p>
         </div>
 
         <div class="pillar-card">
-          <div class="pillar-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/><path d="M19 3v4M21 5h-4"/></svg>
+          <div class="pillar-top">
+            <span class="pillar-idx">04 · Cabin media</span>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
           </div>
-          <h3>3 Dynamic Themes &amp; Starlight</h3>
-          <p>Three rich cabin lighting themes adapt automatically across flight phases, paired with a customizable Starlight ceiling (Auto, Always On, or Off).</p>
+          <h3>Gate-to-gate video &amp; music</h3>
+          <p>Search and stream online videos and music directly inside the cabin, or play movies and MP3 or FLAC albums stored on your PC</p>
         </div>
 
         <div class="pillar-card">
-          <div class="pillar-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+          <div class="pillar-top">
+            <span class="pillar-idx">05 · Flight telemetry</span>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
           </div>
-          <h3>Online Video &amp; Music Gate-to-Gate</h3>
-          <p>Search and stream online videos and music directly inside the cabin from boarding to arrival, or play your own movies and MP3/FLAC albums from your PC.</p>
+          <h3>SimBrief map, news &amp; 8 games</h3>
+          <p>Follow live Boeing 777 telemetry, a day-night moving map, regional flyover notes, arrival weather, live world news, and 8 touch games</p>
         </div>
 
         <div class="pillar-card">
-          <div class="pillar-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
+          <div class="pillar-top">
+            <span class="pillar-idx">06 · Second screen</span>
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
           </div>
-          <h3>SimBrief Flight Map, News &amp; Games</h3>
-          <p>Track live Flight Data, an interactive Day/Night Moving Map, Flying Over highlights, Destination Weather, Live World News, and 8 built-in seatback games.</p>
-        </div>
-
-        <div class="pillar-card">
-          <div class="pillar-icon">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
-          </div>
-          <h3>Phone &amp; Tablet Dual-Mode</h3>
-          <p>Scan a QR code on the seatback screen to connect your real phone or tablet in Passenger Mode or unlock deep cockpit &amp; SimBrief data in Flight Simmer Mode.</p>
+          <h3>Dual-mode phone &amp; tablet web app</h3>
+          <p>Scan a seatback QR code to open Passenger Mode on the couch or Flight Simmer Mode for live fuel, winds, METAR, and SimBrief OFP progress</p>
         </div>
       </div>
     </div>
@@ -192,31 +207,37 @@
   <!-- ==================== BUSINESS CLASS POP-OUT SCREENS ==================== -->
   <section class="section-alt" id="business">
     <div class="container split-showcase">
-      <div class="media-frame">
-        <video autoplay muted loop playsinline controls poster="assets/posters/business-popout.jpg">
-          <source src="assets/videos/business-popout.mp4" type="video/mp4" />
-        </video>
+      <div class="bezel-frame">
+        <div class="bezel-bar">
+          <span class="bezel-bar-left"><span class="status-dot"></span>Business cabin · Seat 7A console</span>
+          <span class="bezel-bar-hint">0:18 loop</span>
+        </div>
+        <div class="bezel-screen">
+          <video autoplay muted loop playsinline controls poster="assets/posters/business-popout.jpg">
+            <source src="assets/videos/business-popout.mp4" type="video/mp4" />
+          </video>
+        </div>
       </div>
 
-      <div>
-        <span class="section-tag">Business Class Cabin</span>
-        <h2 style="font-size:clamp(1.75rem,3vw,2.45rem);margin:0 0 14px;line-height:1.15;">Deployable Pop-Out Screens &amp; One-Tap Crew Stow</h2>
-        <p style="color:var(--text-soft);margin:0;">
-          In Business Class, monitors do not just sit static. Swing your personal screen out from its side console for the flight, enjoy full touch navigation across movies, live maps, and dining.
+      <div class="split-copy">
+        <div class="avionics-kicker">Business Class cabin</div>
+        <h2>Deployable pop-out monitors with one-tap crew stow</h2>
+        <p>
+          In Business Class, monitors do not sit static. Swing your personal display out from its side console for the flight and navigate movies, live maps, and dining by touch.
         </p>
 
-        <ul class="check-list">
+        <ul class="spec-list">
           <li>
-            <span class="check-badge">&#10003;</span>
-            <span><strong>Smooth Pop-Out Animation:</strong> Click to deploy Business Class seat monitors out of their side compartments whenever you want to watch.</span>
+            <span class="spec-icon-box"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <span><strong>Smooth deployment animation:</strong> Click any Business Class seat console to deploy its monitor out of the side compartment whenever you want to watch</span>
           </li>
           <li>
-            <span class="check-badge">&#10003;</span>
-            <span><strong>Manage from Galley CMS:</strong> Close and stow all 40 Business Class screens simultaneously right from the CMS.</span>
+            <span class="spec-icon-box"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <span><strong>Centralized galley stow:</strong> Retract and stow all 40 Business Class screens simultaneously from the forward galley CMS</span>
           </li>
           <li>
-            <span class="check-badge">&#10003;</span>
-            <span><strong>Full Interactive Seatback OS:</strong> Every Business, Economy, and Bulkhead display runs live flight telemetry, entertainment, and cabin alerts smoothly.</span>
+            <span class="spec-icon-box"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+            <span><strong>Shared seatback OS:</strong> Every Business, Economy, and bulkhead display runs live flight telemetry, streaming media, and cabin PA alerts</span>
           </li>
         </ul>
       </div>
@@ -227,17 +248,25 @@
   <section id="cms">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Galley Purser Station</span>
-        <h2>Interactive Cabin Management System (CMS)</h2>
-        <p>Step into the galley and command every cabin system, including passenger IFE screens, safety videos, predefined PA announcements, lighting, doors, climate, and realistic water &amp; waste servicing.</p>
+        <div class="avionics-kicker">Galley purser station</div>
+        <h2>Interactive Cabin Management System</h2>
+        <p>Step into the forward galley to manage passenger IFE power, safety briefings, crew PA announcements, lighting, doors, climate, and ground water and waste servicing</p>
       </div>
 
-      <div class="tab-bar" id="cms-tab-bar"></div>
+      <div class="segmented-bar" id="cms-tab-bar" role="tablist" aria-label="Cabin Management System screens"></div>
 
       <div class="explorer-card">
-        <div class="explorer-img-wrap" id="cms-exp-wrap">
-          <img id="cms-exp-img" src="assets/images/cms-cabin-pa.jpg" alt="Interactive CMS Preview" />
-          <span class="zoom-hint">&#128269; Click to enlarge</span>
+        <div class="bezel-frame">
+          <div class="bezel-bar">
+            <span class="bezel-bar-left"><span class="status-dot"></span>Galley CMS · Purser terminal</span>
+            <span class="bezel-bar-hint">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              Inspect
+            </span>
+          </div>
+          <div class="bezel-screen zoomable explorer-aspect" id="cms-exp-wrap">
+            <img id="cms-exp-img" src="assets/images/cms-cabin-pa.jpg" alt="Interactive CMS preview" />
+          </div>
         </div>
         <div class="explorer-info">
           <h3 id="cms-exp-title"></h3>
@@ -247,93 +276,115 @@
       </div>
 
       <!-- CMS PA, Safety Video & IFE Power Live Feature Video -->
-      <div class="cms-video-showcase">
-        <div>
-          <video controls preload="metadata" poster="assets/posters/Pa-safetyvideo-feature.jpg">
-            <source src="assets/videos/Pa-safetyvideo-feature.mp4" type="video/mp4" />
-          </video>
-        </div>
-        <div class="cms-video-info">
-          <span class="section-tag">Live In-Sim Demo · 1:10</span>
-          <h3>Boarding Music, Safety Video, IFE Power &amp; Crew PA in Action</h3>
-          <p>Watch the galley CMS control the passenger cabin in real time: start Boarding Music, launch the Safety Video, switch passenger IFE screens ON or OFF, and trigger predefined Crew PA Announcements that automatically pause passenger entertainment.</p>
+      <div class="sub-panel">
+        <div class="cms-video-grid">
+          <div class="bezel-frame">
+            <div class="bezel-bar">
+              <span class="bezel-bar-left">In-sim capture · Galley PA &amp; safety briefing</span>
+              <span class="bezel-bar-hint">1:10</span>
+            </div>
+            <div class="bezel-screen">
+              <video controls preload="metadata" poster="assets/posters/Pa-safetyvideo-feature.jpg">
+                <source src="assets/videos/Pa-safetyvideo-feature.mp4" type="video/mp4" />
+              </video>
+            </div>
+          </div>
+          <div>
+            <div class="avionics-kicker">Live in-sim demonstration</div>
+            <h3>Boarding music, safety video, IFE power, and crew PA</h3>
+            <p>Watch the galley panel control the passenger cabin in real time: start boarding music, launch the safety briefing, switch seatback screens on or off, and trigger crew PA announcements that automatically pause passenger media.</p>
+          </div>
         </div>
       </div>
 
       <!-- Safety Video vs Automatic Safety Slideshow -->
-      <div class="safety-modes-panel">
-        <div class="safety-modes-head">
-          <span class="section-tag">Smart Safety Briefing</span>
-          <h3>Airline Safety Video &amp; Automatic Slideshow Fallback</h3>
-          <p>When a safety video is available in your custom airline profile, all cabin screens play your airline's video, and the <strong>Auto / Manual</strong> setting (in NSkyApp Web Dashboard) lets you choose whether to trigger it automatically during pushback or play it manually from the CMS. When no video is set for the airline, the system automatically triggers the built-in <strong>Safety Slideshow</strong> briefing instead.</p>
+      <div class="sub-panel">
+        <div class="sub-panel-head">
+          <div class="avionics-kicker">Safety briefing logic</div>
+          <h3>Airline safety video with automatic slideshow fallback</h3>
+          <p>When a safety video is present in your active airline profile, all cabin screens play that video, and the <strong>Auto / Manual</strong> setting in the NSkyApp web dashboard lets you launch it automatically on pushback or trigger it from the CMS. When no custom video is assigned, the cabin automatically displays the built-in <strong>Safety Slideshow</strong> briefing.</p>
         </div>
 
         <div class="safety-modes-grid">
           <div class="safety-mode-card">
-            <div class="explorer-img-wrap" style="border:none;border-bottom:1px solid var(--border);border-radius:0;" data-zoom="assets/images/safety-video.jpg" data-title="Custom Airline Safety Video - Auto during pushback or Manual launch from CMS">
-              <img src="assets/images/safety-video.jpg" alt="Airline Safety Video on Cabin Screen" loading="lazy" />
-              <span class="zoom-hint">&#128269; Click to enlarge</span>
+            <div class="safety-mode-media" data-zoom="assets/images/safety-video.jpg" data-title="Custom airline safety video — automatic on pushback or manual launch from CMS">
+              <img src="assets/images/safety-video.jpg" alt="Airline safety video playing on cabin screen" loading="lazy" />
+              <span class="corner-inspect">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                Inspect
+              </span>
             </div>
             <div class="safety-mode-body">
-              <h4>Airline Safety Video (Auto Pushback or Manual)</h4>
-              <p>Plays when a safety video is configured for your airline. Choose <strong>Auto</strong> to launch automatically during pushback, or <strong>Manual</strong> to start and stop it anytime from the CMS.</p>
+              <h4>Airline safety video (Auto pushback or Manual)</h4>
+              <p>Plays whenever a safety video is configured for your airline. Set <strong>Auto</strong> to trigger during pushback, or <strong>Manual</strong> to start and stop it from the galley CMS.</p>
             </div>
           </div>
 
           <div class="safety-mode-card">
-            <div class="explorer-img-wrap" style="border:none;border-bottom:1px solid var(--border);border-radius:0;" data-zoom="assets/images/slideshow-safety.jpg" data-title="Automatic Safety Slideshow - Triggered automatically when no airline safety video is set">
-              <img src="assets/images/slideshow-safety.jpg" alt="Built-in Safety Slideshow on Cabin Screen" loading="lazy" />
-              <span class="zoom-hint">&#128269; Click to enlarge</span>
+            <div class="safety-mode-media" data-zoom="assets/images/slideshow-safety.jpg" data-title="Automatic safety slideshow — triggered when no custom airline video is configured">
+              <img src="assets/images/slideshow-safety.jpg" alt="Built-in safety slideshow on cabin screen" loading="lazy" />
+              <span class="corner-inspect">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                Inspect
+              </span>
             </div>
             <div class="safety-mode-body">
-              <h4>Automatic Safety Slideshow</h4>
-              <p>Triggered automatically whenever no custom safety video is set for the airline (or when Slideshow mode is selected), ensuring every flight has a complete visual briefing.</p>
+              <h4>Automatic safety slideshow</h4>
+              <p>Runs automatically whenever an airline profile has no custom safety video or when Slideshow mode is selected, giving every departure a visual briefing.</p>
             </div>
           </div>
         </div>
       </div>
 
       <!-- Cockpit Door & ACP PA Knob Acoustic Realism -->
-      <div class="pa-acoustics-panel">
+      <div class="sub-panel">
         <div class="pa-acoustics-grid">
-          <div class="explorer-img-wrap" data-zoom="assets/images/pa-knob-sound.jpg" data-title="Cockpit Pedestal Audio Control Panel (ACP) - Press the PA receiver knob to monitor live cabin audio from the flight deck">
-            <img src="assets/images/pa-knob-sound.jpg" alt="PMDG 777 Cockpit Audio Control Panel PA Receiver Knob" loading="lazy" style="aspect-ratio: 1597 / 945; object-fit: cover;" />
-            <span class="zoom-hint">&#128269; Click to enlarge</span>
+          <div class="bezel-frame">
+            <div class="bezel-bar">
+              <span class="bezel-bar-left">Flight deck pedestal · ACP PA receiver</span>
+              <span class="bezel-bar-hint">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                Inspect
+              </span>
+            </div>
+            <div class="bezel-screen zoomable pa-acoustics-img" data-zoom="assets/images/pa-knob-sound.jpg" data-title="Cockpit pedestal Audio Control Panel (ACP) — press the PA receiver knob to monitor live cabin audio from the flight deck">
+              <img src="assets/images/pa-knob-sound.jpg" alt="PMDG 777 cockpit Audio Control Panel PA receiver knob" loading="lazy" />
+            </div>
           </div>
 
-          <div class="pa-acoustics-info">
-            <span class="section-tag">3D Cockpit &amp; Cabin Sound Isolation</span>
-            <h3>Cockpit Door Attenuation &amp; Pedestal PA Knob Monitoring</h3>
+          <div>
+            <div class="avionics-kicker">3D cockpit &amp; cabin acoustic isolation</div>
+            <h3>Cockpit door attenuation and pedestal PA knob monitoring</h3>
             <p>
-              <strong>NSkyApp</strong> tracks your live camera between the flight deck and passenger cabin, the physical <strong>PMDG 777 Cockpit Door</strong>, and all three cockpit <strong>Audio Control Panel (ACP) PA knobs</strong>. Every cabin sound - including <strong>Crew PA Announcements, Boarding Music, Safety Videos, Online Video &amp; Music, and Local PC Movies &amp; Music</strong> - responds dynamically in real time:
+              <strong>NSkyApp</strong> tracks your camera position between the flight deck and cabin, the physical <strong>PMDG 777 cockpit door</strong>, and all three pedestal <strong>Audio Control Panel (ACP) PA knobs</strong>. Boarding music, crew PA, safety videos, and passenger media attenuate in real time:
             </p>
 
             <div class="pa-sound-states">
               <div class="pa-state-row">
-                <span class="pa-vol-badge full">100%</span>
+                <span class="pa-vol-readout">100% cabin</span>
                 <div>
-                  <strong>In the Passenger Cabin:</strong> Full, clear cabin audio whenever your camera is behind the cockpit door in the galley or cabin.
+                  <strong>Passenger cabin:</strong> Full cabin audio whenever your camera is aft of the cockpit door in the galley or seating zones
                 </div>
               </div>
 
               <div class="pa-state-row">
-                <span class="pa-vol-badge muted">0%</span>
+                <span class="pa-vol-readout">0% muted</span>
                 <div>
-                  <strong>In Cockpit - Door Closed &amp; PA Knob OFF:</strong> Completely silent flight deck so cabin announcements, music, or movies never interrupt ATC or cockpit flows.
+                  <strong>Cockpit, door closed &amp; PA off:</strong> Silent flight deck so cabin announcements and media never step on ATC or checklists
                 </div>
               </div>
 
               <div class="pa-state-row">
-                <span class="pa-vol-badge muffled">40%</span>
+                <span class="pa-vol-readout">40% doorway</span>
                 <div>
-                  <strong>In Cockpit - Door Open &amp; PA Knob OFF:</strong> Open the cockpit door at the gate and hear Boarding Music, Safety Videos, PA announcements, and cabin media naturally attenuated at 40% volume.
+                  <strong>Cockpit, door open &amp; PA off:</strong> Open the flight deck door at the gate to hear boarding music and briefings attenuated through the doorway
                 </div>
               </div>
 
-              <div class="pa-state-row highlight">
-                <span class="pa-vol-badge pa-on">PA ON · 100%</span>
+              <div class="pa-state-row active-pa">
+                <span class="pa-vol-readout">100% · PA on</span>
                 <div>
-                  <strong>In Cockpit - ACP PA Knob ON:</strong> Push the <strong>PA</strong> receiver knob on the Captain, First Officer, or Observer pedestal ACP to monitor live Crew PA Announcements, Boarding Music, Safety Videos, and cabin audio at full volume even with the cockpit door closed.
+                  <strong>Cockpit, ACP PA knob active:</strong> Latch the <strong>PA</strong> receiver knob on the Captain, First Officer, or Observer ACP to monitor cabin audio with the door closed
                 </div>
               </div>
             </div>
@@ -342,54 +393,62 @@
       </div>
 
       <!-- CMS Notification & Alert Color System -->
-      <div class="cms-alert-panel">
-        <div class="cms-alert-head">
-          <span class="section-tag">Crew Status &amp; Alert System</span>
-          <h3>Smart CMS Notifications: Red Critical vs. Yellow Warning</h3>
-          <p>Whether you are navigating the CMS tabs or walking past the locked galley screen, color-coded status dots, PIN summaries, and the bottom standby wake bar tell you the exact state of the cabin at a glance:</p>
+      <div class="sub-panel">
+        <div class="sub-panel-head">
+          <div class="avionics-kicker">Crew status &amp; alert indicators</div>
+          <h3>Red critical alerts and amber service indicators</h3>
+          <p>Across CMS tabs, the PIN lock summary, and the bottom standby wake bar, color-coded indicators show cabin state at a glance without unlocking the terminal.</p>
         </div>
 
         <div class="cms-alert-grid">
           <div class="alert-legend-cards">
-            <div class="alert-rule-card red">
+            <div class="alert-rule-card">
               <div class="alert-badge-row">
                 <span class="dot-ind red"></span>
-                <span>Red - Critical Alert (Immediate Crew Attention)</span>
+                <span>Red — critical crew attention</span>
               </div>
               <ul>
-                <li><strong>Cabin Door Open:</strong> Any aircraft door (<code>1L-5R</code>) is open (<em>Doors / Climate</em> red dot + red open door list on lock screen).</li>
-                <li><strong>Passenger IFE Power OFF:</strong> Seatback &amp; bulkhead screens are switched off (<em>Cabin &amp; PA</em> red dot).</li>
-                <li><strong>Critical Water or Waste:</strong> Potable water drops below <strong>10%</strong> or waste tanks reach <strong>85%+</strong> full (<em>Maintenance</em> red dot).</li>
+                <li><strong>Cabin door open:</strong> Any door (<code>1L–5R</code>) is open, marking <strong>Doors / Climate</strong> and listing open doors on the lock screen</li>
+                <li><strong>Passenger IFE power off:</strong> Seatback and bulkhead monitors are powered down on <strong>Cabin &amp; PA</strong></li>
+                <li><strong>Critical water or waste:</strong> Potable water drops below <strong>10%</strong> or waste reaches <strong>85%+</strong> on <strong>Maintenance</strong></li>
               </ul>
             </div>
 
-            <div class="alert-rule-card yellow">
+            <div class="alert-rule-card">
               <div class="alert-badge-row">
                 <span class="dot-ind yellow"></span>
-                <span>Yellow - Warning or Active Cabin Service</span>
+                <span>Amber — active service or threshold</span>
               </div>
               <ul>
-                <li><strong>Active Cabin Audio / Briefing:</strong> Boarding Music, Safety Video/Slideshow, or a Crew PA Announcement is currently playing (<em>Cabin &amp; PA</em> yellow dot).</li>
-                <li><strong>Water or Waste Attention:</strong> Potable water falls below <strong>20%</strong> or waste tanks reach <strong>70%+</strong> full (<em>Maintenance</em> yellow dot).</li>
+                <li><strong>Active cabin audio or briefing:</strong> Boarding music, safety video or slideshow, or a crew PA is playing on <strong>Cabin &amp; PA</strong></li>
+                <li><strong>Servicing threshold:</strong> Potable water falls below <strong>20%</strong> or waste tanks reach <strong>70%+</strong> on <strong>Maintenance</strong></li>
               </ul>
             </div>
 
-            <div class="alert-rule-card both">
+            <div class="alert-rule-card">
               <div class="alert-badge-row">
                 <span class="dot-ind both"></span>
-                <span>Red-to-Yellow Wake Bar (Both Active While Locked)</span>
+                <span>Split red-amber wake bar while locked</span>
               </div>
               <ul>
-                <li>When the CMS is asleep or PIN-locked, the bottom <strong>Touch-to-Unlock bar</strong> glows <strong>Red</strong>, <strong>Yellow</strong>, or a <strong>Red-to-Yellow gradient</strong> when both a critical alert and an active service/warning are occurring simultaneously.</li>
+                <li>When the terminal is asleep or PIN-locked, the bottom <strong>Touch-to-Unlock</strong> bar shows red, amber, or a split bar when both states are active together</li>
               </ul>
             </div>
           </div>
 
           <div>
-            <div class="notif-viewer-pills" id="cms-notif-pills"></div>
-            <div class="explorer-img-wrap" id="cms-notif-wrap">
-              <img id="cms-notif-img" src="assets/images/cms-notif-doors-red.jpg" alt="CMS Notification Alert Preview" style="aspect-ratio: 4 / 3; object-fit: cover;" />
-              <span class="zoom-hint">&#128269; Click to enlarge</span>
+            <div class="notif-viewer-pills" id="cms-notif-pills" role="tablist" aria-label="CMS alert states"></div>
+            <div class="bezel-frame">
+              <div class="bezel-bar">
+                <span class="bezel-bar-left">CMS status indicator preview</span>
+                <span class="bezel-bar-hint">
+                  <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                  Inspect
+                </span>
+              </div>
+              <div class="bezel-screen zoomable notif-aspect" id="cms-notif-wrap">
+                <img id="cms-notif-img" src="assets/images/cms-notif-doors-red.jpg" alt="CMS notification alert preview" />
+              </div>
             </div>
             <div class="notif-cap" id="cms-notif-cap"></div>
           </div>
@@ -402,62 +461,69 @@
   <section class="section-alt" id="lighting">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Mood Lighting &amp; Starlight Ceiling</span>
-        <h2>Starlight Cabin &amp; 3 Dynamic Cabin Lighting Themes</h2>
-        <p>Preview the <strong>Starlight Cabin</strong> ceiling and click each of the <strong>3 dynamic cabin lighting themes</strong> below to see how the PMDG 777 cabin transforms. Leave lighting in <strong>AUTO</strong> on the CMS to adapt dynamically across flight phases, or pick any scene manually.</p>
+        <div class="avionics-kicker">Cabin lighting &amp; Starlight ceiling</div>
+        <h2>Overhead Starlight and three phase-aware lighting scenes</h2>
+        <p>Select each scene below to preview how the PMDG 777 cabin shifts from boarding to overnight cruise. Leave lighting in <strong>Auto</strong> on the CMS to follow flight phases automatically, or select any preset manually.</p>
       </div>
 
       <div class="theme-switcher-grid">
-        <div>
-          <div class="theme-cards">
-            <button type="button" class="theme-option active" data-theme="starlight">
-              <div>
-                <h4>Starlight</h4>
-                <p>Relaxing starry night sky overhead, configurable in CMS to Auto (Cruise &amp; Night), Always On, or Off.</p>
-              </div>
-            </button>
+        <div class="theme-cards">
+          <button type="button" class="theme-option active" data-theme="starlight">
+            <span class="theme-swatch-bar starlight-mark" aria-hidden="true"></span>
+            <div>
+              <h4>Starlight ceiling</h4>
+              <p>Overhead starfield configurable in CMS to Auto (cruise and night), Always On, or Off</p>
+            </div>
+          </button>
 
-            <button type="button" class="theme-option" data-theme="midnight">
-              <div class="swatches">
-                <span class="swatch" style="background:#6366f1;"></span>
-                <span class="swatch" style="background:#a855f7;"></span>
-                <span class="swatch" style="background:#ffffff;"></span>
-              </div>
-              <div>
-                <h4>Midnight Twilight</h4>
-                <p>Deep royal indigo &amp; soft violet ceiling wash crafted for relaxing overnight cruise.</p>
-              </div>
-            </button>
+          <button type="button" class="theme-option" data-theme="midnight">
+            <span class="theme-swatch-bar" aria-hidden="true">
+              <span style="background:#4f46e5"></span>
+              <span style="background:#7e22ce"></span>
+              <span style="background:#cbd5e1"></span>
+            </span>
+            <div>
+              <h4>Midnight Twilight</h4>
+              <p>Deep indigo and muted violet wash built for overnight oceanic cruise</p>
+            </div>
+          </button>
 
-            <button type="button" class="theme-option" data-theme="sunset">
-              <div class="swatches">
-                <span class="swatch" style="background:#f59e0b;"></span>
-                <span class="swatch" style="background:#fb923c;"></span>
-                <span class="swatch" style="background:#fef08a;"></span>
-              </div>
-              <div>
-                <h4>Golden Sunset</h4>
-                <p>Warm amber &amp; sunset glow across cabin sidewalls for boarding, dining, and dusk transitions.</p>
-              </div>
-            </button>
+          <button type="button" class="theme-option" data-theme="sunset">
+            <span class="theme-swatch-bar" aria-hidden="true">
+              <span style="background:#d97706"></span>
+              <span style="background:#ea580c"></span>
+              <span style="background:#fde68a"></span>
+            </span>
+            <div>
+              <h4>Golden Sunset</h4>
+              <p>Warm amber sidewall illumination for boarding, meal service, and dusk</p>
+            </div>
+          </button>
 
-            <button type="button" class="theme-option" data-theme="pacific">
-              <div class="swatches">
-                <span class="swatch" style="background:#14b8a6;"></span>
-                <span class="swatch" style="background:#eab308;"></span>
-                <span class="swatch" style="background:#fef08a;"></span>
-              </div>
-              <div>
-                <h4>Pacific Dusk</h4>
-                <p>Horizon teal-cyan &amp; soft golden wash across Business and Economy cabins.</p>
-              </div>
-            </button>
-          </div>
+          <button type="button" class="theme-option" data-theme="pacific">
+            <span class="theme-swatch-bar" aria-hidden="true">
+              <span style="background:#0d9488"></span>
+              <span style="background:#ca8a04"></span>
+              <span style="background:#fef08a"></span>
+            </span>
+            <div>
+              <h4>Pacific Dusk</h4>
+              <p>Horizon teal and warm gold wash across Business and Economy zones</p>
+            </div>
+          </button>
         </div>
 
-        <div class="explorer-img-wrap" id="theme-preview-wrap">
-          <img id="theme-preview-img" src="assets/images/econ-starlight-wide.jpg" alt="Starlight Cabin and Lighting Theme Preview" />
-          <span class="zoom-hint">&#128269; Click to enlarge</span>
+        <div class="bezel-frame">
+          <div class="bezel-bar">
+            <span class="bezel-bar-left"><span class="status-dot"></span>Boeing 777 cabin · Lighting scene</span>
+            <span class="bezel-bar-hint">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              Inspect
+            </span>
+          </div>
+          <div class="bezel-screen zoomable explorer-aspect" id="theme-preview-wrap">
+            <img id="theme-preview-img" src="assets/images/econ-starlight-wide.jpg" alt="Starlight cabin and lighting theme preview" />
+          </div>
         </div>
       </div>
     </div>
@@ -467,17 +533,25 @@
   <section id="ife">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Passenger Entertainment</span>
-        <h2>Explore Every Seatback IFE Screen</h2>
-        <p>From gate-to-gate online video &amp; music to SimBrief moving maps, live world news, and 8 built-in games, click any tab below to preview the passenger experience.</p>
+        <div class="avionics-kicker">Seatback entertainment</div>
+        <h2>Explore every seatback and bulkhead IFE screen</h2>
+        <p>From gate-to-gate video and music streaming to SimBrief moving maps, live world news, and 8 built-in games, choose any tab to inspect the passenger interface</p>
       </div>
 
-      <div class="tab-bar" id="ife-tab-bar"></div>
+      <div class="segmented-bar" id="ife-tab-bar" role="tablist" aria-label="Seatback IFE screens"></div>
 
       <div class="explorer-card">
-        <div class="explorer-img-wrap" id="ife-exp-wrap">
-          <img id="ife-exp-img" src="assets/images/ife-home-bento.jpg" alt="Seatback IFE Preview" />
-          <span class="zoom-hint">&#128269; Click to enlarge</span>
+        <div class="bezel-frame">
+          <div class="bezel-bar">
+            <span class="bezel-bar-left"><span class="status-dot"></span>Seatback HD display · Passenger OS</span>
+            <span class="bezel-bar-hint">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              Inspect
+            </span>
+          </div>
+          <div class="bezel-screen zoomable explorer-aspect" id="ife-exp-wrap">
+            <img id="ife-exp-img" src="assets/images/ife-home-bento.jpg" alt="Seatback IFE preview" />
+          </div>
         </div>
         <div class="explorer-info">
           <h3 id="ife-exp-title"></h3>
@@ -492,37 +566,48 @@
   <section class="section-alt" id="mobile">
     <div class="container">
       <div class="split-showcase">
-        <div class="explorer-img-wrap" data-zoom="assets/images/ife-mobile-pair.jpg" data-title="Pair Your iPhone, iPad, or Android Device via QR Code">
-          <img src="assets/images/ife-mobile-pair.jpg" alt="Pair Phone or Tablet QR Code on Seatback IFE" loading="lazy" />
-          <span class="zoom-hint">&#128269; Click to enlarge</span>
+        <div class="bezel-frame">
+          <div class="bezel-bar">
+            <span class="bezel-bar-left">Local Wi-Fi pairing · Device tab</span>
+            <span class="bezel-bar-hint">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              Inspect
+            </span>
+          </div>
+          <div class="bezel-screen zoomable explorer-aspect" data-zoom="assets/images/ife-mobile-pair.jpg" data-title="Pair your iPhone, iPad, or Android device over local Wi-Fi via seatback QR code">
+            <img src="assets/images/ife-mobile-pair.jpg" alt="Pair phone or tablet QR code on seatback IFE" loading="lazy" />
+          </div>
         </div>
 
-        <div>
-          <span class="section-tag">Phone &amp; Tablet Companion</span>
-          <h2 style="font-size:clamp(1.75rem,3vw,2.45rem);margin:0 0 14px;line-height:1.15;">Connect Your Real Phone or Tablet via QR Code</h2>
-          <p style="color:var(--text-soft);margin:0;">
-            Open the <strong>Device</strong> tab on any seatback screen and scan the QR code with your iPhone, iPad, or Android device over your home Wi-Fi, with zero mobile app install required. Switch effortlessly between two dedicated modes:
+        <div class="split-copy">
+          <div class="avionics-kicker">Mobile companion</div>
+          <h2>Connect your phone or tablet via seatback QR code</h2>
+          <p>
+            Open the <strong>Device</strong> tab on any seatback display and scan the QR code from an iPhone, iPad, or Android browser over your local network. No mobile app installation is required, with two modes built in:
           </p>
 
           <div class="dual-modes">
             <div class="mode-box">
-              <span class="mode-tag">Passenger Mode</span>
-              <h4>Relax in the Cabin or on the Couch</h4>
-              <p>Follow the interactive Day/Night world map &amp; altitude chart, control movies &amp; music with a mini-player, read live news, play 2048 &amp; Trivia, and order meals &amp; drinks.</p>
+              <div class="mode-kicker">01 · Passenger Mode</div>
+              <h4>Cabin &amp; couch companion</h4>
+              <p>Track the day-night route map and altitude profile, control movies and music, read live news, play 2048 and trivia, and browse dining menus</p>
             </div>
 
-            <div class="mode-box simmer">
-              <span class="mode-tag">Flight Simmer Mode</span>
-              <h4>Deep Pilot &amp; SimBrief Telemetry</h4>
-              <p>Unlock live flight-deck data right on your phone or tablet: IAS/Mach, winds, Fuel on Board (FOB), MCP targets, Top of Descent (T/D), live METAR &amp; TAF, runways, and SimBrief OFP &amp; ETOPS progress.</p>
+            <div class="mode-box">
+              <div class="mode-kicker">02 · Flight Simmer Mode</div>
+              <h4>Flight deck &amp; SimBrief telemetry</h4>
+              <p>Monitor IAS/Mach, winds, fuel on board (FOB), MCP targets, top of descent (T/D), live METAR and TAF, active runways, and SimBrief OFP and ETOPS progress</p>
             </div>
           </div>
         </div>
       </div>
 
       <div class="mobile-phones-head">
-        <h3>Mobile Web App Screens (Dark &amp; Bright Themes)</h3>
-        <span>&#128269; Click any phone screen to view full size</span>
+        <h3>Mobile web app screens (dark and light themes)</h3>
+        <span class="mobile-phones-hint">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+          Select any screen to inspect full size
+        </span>
       </div>
       <div class="phone-strip" id="phone-strip"></div>
     </div>
@@ -532,39 +617,51 @@
   <section id="companion">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">NSkyApp in Your Windows System Tray</span>
-        <h2>Right-Click in Tray to Open the NSkyApp Web Dashboard</h2>
-        <p><strong>NSkyApp</strong> runs in your Windows System Tray in the background. Simply <strong>right-click the NSkyApp tray icon</strong> anytime to open the <strong>NSkyApp Web Dashboard</strong> in your browser, letting you adjust settings, upload your own videos &amp; music, or customize your own airline.</p>
+        <div class="avionics-kicker">Windows system tray companion</div>
+        <h2>Right-click in the tray to open the NSkyApp web dashboard</h2>
+        <p><strong>NSkyApp</strong> runs quietly in your Windows system tray. Right-click the tray icon anytime to open its local browser dashboard, configure airline profiles, or drop in personal movies and music.</p>
       </div>
 
       <div class="app-cards">
         <div class="app-card">
-          <div class="app-card-img" data-zoom="assets/images/nskyapp-airlines.jpg" data-title="NSkyApp - Per-Airline Logos, Theme Colors, Safety Videos &amp; PA Audio">
-            <img src="assets/images/nskyapp-airlines.jpg" alt="Per-Airline Customization" loading="lazy" />
+          <div class="app-card-img" data-zoom="assets/images/nskyapp-airlines.jpg" data-title="NSkyApp — per-airline logos, theme colors, safety videos, and PA audio">
+            <img src="assets/images/nskyapp-airlines.jpg" alt="Per-airline customization in NSkyApp" loading="lazy" />
+            <span class="corner-inspect">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              Inspect
+            </span>
           </div>
           <div class="app-card-body">
-            <h3>Custom Airlines, Logos &amp; PA</h3>
-            <p>Open the NSkyApp Web Dashboard from your tray to pick any airline ICAO or add your own, and upload custom logos, highlight colors, safety videos, boarding music, and PA announcements.</p>
+            <h3>Custom airlines, logos &amp; PA</h3>
+            <p>Select any airline ICAO profile or create your own with custom logos, cabin accent colors, safety videos, boarding music, and crew PA audio</p>
           </div>
         </div>
 
         <div class="app-card">
-          <div class="app-card-img" data-zoom="assets/images/nskyapp-library.jpg" data-title="NSkyApp - Drag-and-Drop Personal Movies &amp; Music">
-            <img src="assets/images/nskyapp-library.jpg" alt="Local Media Library" loading="lazy" />
+          <div class="app-card-img" data-zoom="assets/images/nskyapp-library.jpg" data-title="NSkyApp — drag-and-drop personal movies and music">
+            <img src="assets/images/nskyapp-library.jpg" alt="Local media library in NSkyApp" loading="lazy" />
+            <span class="corner-inspect">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              Inspect
+            </span>
           </div>
           <div class="app-card-body">
-            <h3>Upload Personal Movies &amp; Music</h3>
-            <p>Drag and drop your own MP4, MKV, WebM, AVI, or MOV videos and MP3/FLAC songs right into the NSkyApp Web Dashboard so they stream immediately in HD on seatback screens.</p>
+            <h3>Local movies &amp; music library</h3>
+            <p>Drag and drop MP4, MKV, WebM, AVI, or MOV videos and MP3 or FLAC albums into the dashboard so they stream in HD across cabin monitors</p>
           </div>
         </div>
 
         <div class="app-card">
-          <div class="app-card-img" data-zoom="assets/images/nskyapp-settings.jpg" data-title="NSkyApp - Briefing Preferences, Mod Repair &amp; Mobile QR">
-            <img src="assets/images/nskyapp-settings.jpg" alt="NSkyApp Settings Dashboard" loading="lazy" />
+          <div class="app-card-img" data-zoom="assets/images/nskyapp-settings.jpg" data-title="NSkyApp — briefing preferences, package repair, and mobile QR">
+            <img src="assets/images/nskyapp-settings.jpg" alt="NSkyApp settings dashboard" loading="lazy" />
+            <span class="corner-inspect">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              Inspect
+            </span>
           </div>
           <div class="app-card-body">
-            <h3>Right-Click Tray Settings &amp; QR</h3>
-            <p>Adjust Video vs. Slideshow safety mode, Auto vs. Manual gate launch, mute safety audio, repair MSFS packages in one click, or display your phone/tablet QR code.</p>
+            <h3>Briefing rules &amp; one-click repair</h3>
+            <p>Choose Video vs Slideshow safety mode, Auto vs Manual pushback launch, repair MSFS Community packages in one click, or display your mobile QR code</p>
           </div>
         </div>
       </div>
@@ -575,28 +672,42 @@
   <section class="section-alt" id="performance">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Engineered for Smooth FPS</span>
-        <h2>Lightweight Disk Size &amp; Minimal GPU VRAM Usage</h2>
-        <p>Developed from the ground up with careful attention to MSFS 2024 main-thread performance and GPU memory.</p>
+        <div class="avionics-kicker">Resource footprint</div>
+        <h2>Small disk footprint and minimal GPU VRAM overhead</h2>
+        <p>Engineered to protect MSFS 2024 main-thread pacing and leave GPU memory free for high-resolution airports and weather</p>
       </div>
 
-      <div class="perf-metrics">
-        <div class="perf-stat-card highlight">
-          <div class="perf-kicker">Active GPU VRAM (In Flight)</div>
-          <div class="perf-big">~25 - 45 MB</div>
-          <p class="perf-sub">Total live VRAM while running across all seatback screens, bulkhead monitors, and galley CMS combined.</p>
+      <div class="perf-layout">
+        <div class="perf-lead-card">
+          <div>
+            <div class="perf-kicker">Active GPU VRAM in flight</div>
+            <div class="perf-big">25–45 <span class="unit">MB</span></div>
+            <p class="perf-sub">Combined live GPU memory across all deployed Business Class monitors, Economy seatback screens, bulkhead displays, and the forward galley CMS</p>
+          </div>
+
+          <div class="vram-meter" aria-label="VRAM share of an 8 GB graphics card">
+            <div class="vram-meter-top">
+              <span>Share of an 8,192 MB (8 GB) GPU budget</span>
+              <span>~0.4%</span>
+            </div>
+            <div class="vram-track">
+              <div class="vram-fill"></div>
+            </div>
+          </div>
         </div>
 
-        <div class="perf-stat-card">
-          <div class="perf-kicker">MSFS Community Size</div>
-          <div class="perf-big">~4.7 - 5.8 MB</div>
-          <p class="perf-sub">Compact cabin &amp; CMS footprint inside your MSFS Community folder (<code>Base</code> + <code>77W</code> / <code>77ER</code>).</p>
-        </div>
+        <div class="perf-side-stack">
+          <div class="perf-stat-card">
+            <div class="perf-kicker">MSFS Community packages</div>
+            <div class="perf-stat-figure">4.7–5.8 MB</div>
+            <p class="perf-sub">Total cabin and CMS package size inside your MSFS Community folder (<code>Base</code> + <code>77W</code> / <code>77ER</code>)</p>
+          </div>
 
-        <div class="perf-stat-card">
-          <div class="perf-kicker">NSkyApp Total Size</div>
-          <div class="perf-big">~41 MB</div>
-          <p class="perf-sub">Installed Windows folder (21.8 MB setup installer), including built-in cabin audio and all MSFS packages.</p>
+          <div class="perf-stat-card">
+            <div class="perf-kicker">Windows companion footprint</div>
+            <div class="perf-stat-figure">41 MB</div>
+            <p class="perf-sub">Installed Windows folder from a 21.8 MB setup executable, bundling default cabin audio and MSFS packages</p>
+          </div>
         </div>
       </div>
     </div>
@@ -605,16 +716,24 @@
   <!-- ==================== UNIFIED VIDEOS & SCREENSHOT GALLERY ==================== -->
   <section id="media">
     <div class="container">
-      <div class="section-head" style="margin-bottom:26px;">
-        <span class="section-tag">Media Showcase</span>
-        <h2>Videos &amp; Screenshot Gallery</h2>
-        <p>Watch live, unedited footage from inside the PMDG 777 cabin or browse high-resolution photos across every system.</p>
-      </div>
+      <div class="section-head-row">
+        <div class="section-head">
+          <div class="avionics-kicker">Walkthroughs &amp; captures</div>
+          <h2>Videos and screenshot gallery</h2>
+          <p>Watch unedited in-sim footage from inside the PMDG 777 cabin or filter 25 full-resolution captures by system</p>
+        </div>
 
-      <div style="text-align:center;">
-        <div class="media-mode-switch">
-          <button type="button" class="media-mode-btn active" data-media-tab="videos">&#9654; Video Walkthroughs (4)</button>
-          <button type="button" class="media-mode-btn" data-media-tab="gallery">&#128444; Photo Gallery (25)</button>
+        <div class="segmented-bar" role="tablist" aria-label="Media format">
+          <button type="button" class="media-mode-btn active" data-media-tab="videos">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+            Video walkthroughs
+            <span class="tab-count">4</span>
+          </button>
+          <button type="button" class="media-mode-btn" data-media-tab="gallery">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
+            Photo gallery
+            <span class="tab-count">25</span>
+          </button>
         </div>
       </div>
 
@@ -627,10 +746,10 @@
             </video>
             <div class="video-meta">
               <div class="video-meta-top">
-                <h3>Seatback IFE, Online Video &amp; Music, and Phone Pairing</h3>
-                <span class="dur-pill">1:33</span>
+                <h3>Seatback IFE, online media, and phone pairing</h3>
+                <span class="dur-readout">1:33</span>
               </div>
-              <p>Full tour of the Welcome screen, online streaming, QR mobile pairing, and seatback controls.</p>
+              <p>Tour of the welcome screen, online video and music streaming, QR mobile pairing, and seat controls</p>
             </div>
           </div>
 
@@ -640,10 +759,10 @@
             </video>
             <div class="video-meta">
               <div class="video-meta-top">
-                <h3>Interactive Cabin Management System (CMS) Tour</h3>
-                <span class="dur-pill">1:29</span>
+                <h3>Interactive Cabin Management System tour</h3>
+                <span class="dur-readout">1:29</span>
               </div>
-              <p>Explore Cabin &amp; PA controls, Boarding Music, Safety Video, Doors/Climate, and Water &amp; Waste servicing.</p>
+              <p>Walkthrough of Cabin &amp; PA controls, boarding music, safety video, doors and climate, and water and waste servicing</p>
             </div>
           </div>
 
@@ -653,10 +772,10 @@
             </video>
             <div class="video-meta">
               <div class="video-meta-top">
-                <h3>Dynamic Cabin Lighting &amp; Starlight Ceiling</h3>
-                <span class="dur-pill">0:42</span>
+                <h3>Dynamic cabin lighting and Starlight ceiling</h3>
+                <span class="dur-readout">0:42</span>
               </div>
-              <p>Watch the 777 cabin transition live across bright boarding, sunset warmth, cruise twilight, and Starlight.</p>
+              <p>Live transitions across bright boarding, sunset amber, cruise twilight, and the overhead Starlight ceiling</p>
             </div>
           </div>
 
@@ -666,23 +785,23 @@
             </video>
             <div class="video-meta">
               <div class="video-meta-top">
-                <h3>Business Class Pop-Out Monitor Deployment</h3>
-                <span class="dur-pill">0:18</span>
+                <h3>Business Class pop-out monitor deployment</h3>
+                <span class="dur-readout">0:18</span>
               </div>
-              <p>Close-up look at the deployable Business Class screen swinging out and stowing smoothly.</p>
+              <p>Close-up capture of the Business Class console monitor swinging out and stowing smoothly</p>
             </div>
           </div>
         </div>
       </div>
 
       <!-- Pane 2: Photo Gallery -->
-      <div id="media-pane-gallery" style="display:none;">
-        <div class="tab-bar">
-          <button type="button" class="tab-btn active" data-gal-filter="all">All Photos</button>
+      <div id="media-pane-gallery" hidden>
+        <div class="segmented-bar" role="tablist" aria-label="Gallery category filter">
+          <button type="button" class="tab-btn active" data-gal-filter="all">All photos</button>
           <button type="button" class="tab-btn" data-gal-filter="cabin">Cabin &amp; Business Class</button>
-          <button type="button" class="tab-btn" data-gal-filter="cms">CMS &amp; Lighting</button>
+          <button type="button" class="tab-btn" data-gal-filter="cms">CMS &amp; lighting</button>
           <button type="button" class="tab-btn" data-gal-filter="ife">Seatback IFE</button>
-          <button type="button" class="tab-btn" data-gal-filter="app">NSkyApp &amp; Mobile</button>
+          <button type="button" class="tab-btn" data-gal-filter="app">NSkyApp &amp; mobile</button>
         </div>
 
         <div class="gallery-grid" id="gallery-grid"></div>
@@ -694,47 +813,88 @@
   <section class="section-alt" id="options">
     <div class="container">
       <div class="section-head">
-        <span class="section-tag">Windows System Tray Companion</span>
-        <h2>How NSkyApp Works: Running in Tray vs. Switched Off</h2>
-        <p><strong>NSkyApp</strong> runs in your Windows System Tray in the background. Right-click the tray icon anytime to open the <strong>NSkyApp Web Dashboard</strong> in your browser, where you can adjust settings, upload videos &amp; music, or customize your own airline. You can also switch <strong>NSkyApp</strong> off at any time, though some multimedia features will not be available while it is closed.</p>
+        <div class="avionics-kicker">Operating modes &amp; download</div>
+        <h2>How NSkyApp runs: active in Windows tray vs switched off</h2>
+        <p><strong>NSkyApp</strong> runs in the background from your Windows system tray so seatback screens can stream audio and video and pair with mobile devices. You can also exit NSkyApp anytime and keep core in-sim cabin systems running standalone.</p>
       </div>
 
       <div class="options-grid">
         <!-- With NSkyApp Running -->
-        <div class="option-card recommended">
-          <span class="rec-ribbon">With NSkyApp Running in Windows Tray</span>
-          <h3>Full Cabin &amp; Multimedia Experience</h3>
-          <p class="option-sub">Runs in your Windows System Tray in the background. Right-click the tray icon to open the NSkyApp Web Dashboard whenever you want to manage settings or media.</p>
+        <div class="option-card primary-mode">
+          <div class="mode-state-line">
+            <span class="status-dot"></span>
+            <span class="state-active">NSkyApp running in Windows tray</span>
+          </div>
+          <h3>Full cabin &amp; multimedia experience</h3>
+          <p class="option-sub">Recommended for normal flights. Right-click the tray icon whenever you want to open the web dashboard to manage airline profiles or media.</p>
 
-          <div class="opt-group-title">All Features Unlocked</div>
+          <div class="opt-group-title">Active capabilities</div>
           <ul class="opt-list">
-            <li><span class="ic-yes">&#10003;</span><span><strong>NSkyApp Web Dashboard:</strong> Right-click the Windows tray icon to adjust settings, upload videos/music, or customize airlines</span></li>
-            <li><span class="ic-yes">&#10003;</span><span><strong>Gate-to-Gate Online Video &amp; Music:</strong> Search and stream live inside the PMDG 777 cabin from boarding to arrival</span></li>
-            <li><span class="ic-yes">&#10003;</span><span><strong>Your Personal Cinema &amp; Music:</strong> Stream MP4/MKV/WebM movies, TV series, and MP3/FLAC albums stored on your PC</span></li>
-            <li><span class="ic-yes">&#10003;</span><span><strong>Full Cabin Soundscape &amp; Cockpit PA Knob Realism:</strong> Boarding Music, spoken Crew PA Announcements, and Safety Videos with realistic Cockpit Door attenuation (40% open / 0% closed) and pedestal ACP PA knob monitoring</span></li>
-            <li><span class="ic-yes">&#10003;</span><span><strong>Phone &amp; Tablet QR Pairing:</strong> Connect any iOS or Android device in Passenger Mode &amp; Flight Simmer Mode</span></li>
-            <li><span class="ic-yes">&#10003;</span><span><strong>Plus Every Core In-Sim System:</strong> Pop-out Business screens, CMS, 3 lighting themes, Starlight, Water &amp; Waste, Moving Map, News &amp; 8 Games</span></li>
+            <li>
+              <span class="opt-ic yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span><strong>NSkyApp web dashboard:</strong> Configure settings, upload local media, and customize airline profiles from your browser</span>
+            </li>
+            <li>
+              <span class="opt-ic yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span><strong>Gate-to-gate online video &amp; music:</strong> Search and stream directly on cabin screens from boarding to arrival</span>
+            </li>
+            <li>
+              <span class="opt-ic yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span><strong>Local PC cinema &amp; music:</strong> Play MP4, MKV, and WebM movies or MP3 and FLAC albums stored on your drive</span>
+            </li>
+            <li>
+              <span class="opt-ic yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span><strong>3D cabin soundscape &amp; ACP PA knob:</strong> Boarding music, crew PA, and safety videos with cockpit door attenuation (40% open, 0% closed) and pedestal PA monitoring</span>
+            </li>
+            <li>
+              <span class="opt-ic yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span><strong>Phone &amp; tablet QR pairing:</strong> Connect iOS and Android browsers in Passenger Mode and Flight Simmer Mode</span>
+            </li>
+            <li>
+              <span class="opt-ic yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span><strong>All core in-sim systems:</strong> Pop-out Business Class monitors, galley CMS, 3 lighting scenes, Starlight, water and waste, moving map, news, and 8 games</span>
+            </li>
           </ul>
         </div>
 
         <!-- When NSkyApp Is Switched Off -->
         <div class="option-card">
-          <span class="std-ribbon">If NSkyApp Is Switched Off</span>
-          <h3>When NSkyApp Is Not Running</h3>
-          <p class="option-sub">You can close or switch off NSkyApp anytime, and core cabin systems stay active inside MSFS 2024 while companion-powered features pause until NSkyApp is started again.</p>
+          <div class="mode-state-line">
+            <span>NSkyApp exited / not running</span>
+          </div>
+          <h3>Standalone in-sim mode</h3>
+          <p class="option-sub">Core Boeing 777 cabin displays and galley controls remain functional inside MSFS 2024 while companion-bridged media features pause.</p>
 
-          <div class="opt-group-title">Still Active Inside MSFS 2024</div>
+          <div class="opt-group-title">Remains active inside MSFS 2024</div>
           <ul class="opt-list">
-            <li><span class="ic-yes">&#10003;</span><span>Pop-out Business Class screens, CMS lighting (3 themes + Starlight), Doors/Climate &amp; Water/Waste servicing</span></li>
-            <li><span class="ic-yes">&#10003;</span><span>Visual Safety Slideshow, SimBrief Flight Info &amp; Moving Map, Live World News, Dining &amp; all 8 In-Flight Games</span></li>
+            <li>
+              <span class="opt-ic yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>Pop-out Business Class screens, CMS lighting (3 scenes + Starlight), doors and climate, and water and waste servicing</span>
+            </li>
+            <li>
+              <span class="opt-ic yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              <span>Visual safety slideshow, SimBrief flight data and moving map, live world news, dining menus, and all 8 seatback games</span>
+            </li>
           </ul>
 
-          <div class="opt-group-title missing">What Will Be Missing While Switched Off</div>
+          <div class="opt-group-title">Paused until NSkyApp starts</div>
           <ul class="opt-list">
-            <li><span class="ic-no">-</span><span>No online video or online music streaming</span></li>
-            <li><span class="ic-no">-</span><span>No playback of local PC movies, TV series, or MP3/FLAC songs</span></li>
-            <li><span class="ic-no">-</span><span>No cabin audio playback (Boarding Music, spoken Crew PA, or Safety Video with sound)</span></li>
-            <li><span class="ic-no">-</span><span>No QR-code Phone &amp; Tablet connection or NSkyApp Web Dashboard customization</span></li>
+            <li>
+              <span class="opt-ic no"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+              <span>Online video and music streaming</span>
+            </li>
+            <li>
+              <span class="opt-ic no"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+              <span>Local PC movies, series, and MP3 or FLAC playback</span>
+            </li>
+            <li>
+              <span class="opt-ic no"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+              <span>Cabin audio output (boarding music, spoken crew PA, and safety video audio)</span>
+            </li>
+            <li>
+              <span class="opt-ic no"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/></svg></span>
+              <span>Phone and tablet QR pairing and web dashboard customization</span>
+            </li>
           </ul>
         </div>
       </div>
@@ -742,78 +902,100 @@
       <!-- Single Unified Download Box -->
       <div class="single-download-box">
         <div>
-          <h3>Download NSkyApp</h3>
-          <p>Includes <strong>NSkyApp</strong> + MSFS 2024 cabin packages automatically (~21.8 MB installer, <em style="color:#fde68a;font-style:normal;">currently supports PMDG 777-200ER &amp; PMDG 777-300ER; PMDG 772LR version is still in process</em>).</p>
+          <h3>Download NSkyApp for MSFS 2024</h3>
+          <p>Installs <strong>NSkyApp</strong> and the MSFS 2024 Community cabin packages automatically</p>
+          <span class="download-meta">NSkyApp_Setup.exe · 21.8 MB · Supports PMDG 777-200ER &amp; 777-300ER (772LR in progress)</span>
         </div>
-        <!-- Permanent GitHub Latest Release installer link (auto-serves newest NSkyApp_Setup.exe) -->
-        <a href="https://github.com/projectnsky/nskyweb/releases/latest/download/NSkyApp_Setup.exe" class="btn btn-primary" rel="noopener noreferrer">&#11015; Download NSkyApp</a>
+        <a href="https://github.com/projectnsky/nskyweb/releases/latest/download/NSkyApp_Setup.exe" class="btn btn-primary" rel="noopener noreferrer">
+          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download NSkyApp
+        </a>
       </div>
     </div>
   </section>
 
-  <!-- ==================== 100% FREE BANNER & BUY ME A COFFEE ==================== -->
+  <!-- ==================== COMMUNITY PROJECT & OPTIONAL SUPPORT ==================== -->
   <section id="free">
     <div class="container free-support-grid">
-      <div class="free-banner left-align">
-        <div><span class="section-tag">Community Project</span></div>
-        <h2>100% Free for All Flight Simmers</h2>
+      <div class="free-banner">
+        <div class="avionics-kicker">Community project</div>
+        <h2>Free for all flight simmers</h2>
         <p>
-          <strong>NSky Project</strong> was created out of passion for commercial aviation, and is shared <strong>completely free of charge</strong> for every flight simmer in the community to enjoy. Happy flying!
+          <strong>NSky</strong> is built out of passion for long-haul commercial flight simulation and shared free of charge with the community. Join the Discord server for release updates, custom airline profiles, and feedback.
         </p>
-        <div style="display:flex;gap:14px;flex-wrap:wrap;">
-          <a href="#options" class="btn btn-primary">&#11015; Download NSkyApp</a>
-          <a href="https://discord.gg/M6kJkC5g72" target="_blank" rel="noopener noreferrer" class="btn btn-discord">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057a.082.082 0 0 0 .031.057 19.9 19.9 0 0 0 5.993 3.03.078.078 0 0 0 .084-.028c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.061 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-3.03.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.028ZM8.02 15.33c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.956-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.956 2.418-2.157 2.418Zm7.975 0c-1.183 0-2.157-1.085-2.157-2.419 0-1.333.955-2.419 2.157-2.419 1.21 0 2.176 1.096 2.157 2.42 0 1.333-.946 2.418-2.157 2.418Z"/></svg>
-            Join Discord
+        <div class="free-actions">
+          <a href="#options" class="btn btn-primary">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            Download NSkyApp
           </a>
-          <a href="#media" data-open-videos="1" class="btn btn-glass">&#9654; Watch Videos</a>
+          <a href="https://discord.gg/M6kJkC5g72" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+            Join Discord
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+          </a>
+          <a href="#media" data-open-videos="1" class="btn btn-secondary">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
+            Watch videos
+          </a>
         </div>
       </div>
 
-      <!-- Bottom Buy Me a Coffee Card + QR Code -->
-      <div class="bmc-bottom-card">
-        <span class="bmc-hero-tag">Optional Support</span>
-        <h3>Enjoying NSkyApp?</h3>
-        <p>If this mod adds joy to your long-haul flights, you can support future updates by buying the team a coffee:</p>
-        <div class="bmc-qr-large" data-zoom="assets/images/buymeacoffee-qr.jpg" data-title="Scan to support Alexis Nguyen - buymeacoffee.com/projectnsky">
-          <img src="assets/images/buymeacoffee-qr.jpg" alt="Buy Me a Coffee QR Code" />
+      <!-- Optional Support Card + QR Code -->
+      <aside class="support-card" aria-label="Optional project support">
+        <div>
+          <div class="avionics-kicker">Optional support</div>
+          <h3>Support future updates</h3>
+          <p>If NSky adds to your long-haul flights, you can buy the developer a coffee to help fund ongoing airframe support.</p>
         </div>
-        <a href="https://buymeacoffee.com/projectnsky" target="_blank" rel="noopener noreferrer" class="btn btn-bmc" style="width:100%;justify-content:center;">
-          &#9749; buymeacoffee.com/projectnsky
-        </a>
-      </div>
+
+        <div class="support-qr-row">
+          <div class="bmc-qr-large" data-zoom="assets/images/buymeacoffee-qr.jpg" data-title="Scan to support ProjectNSky — buymeacoffee.com/projectnsky">
+            <img src="assets/images/buymeacoffee-qr.jpg" alt="Buy Me a Coffee QR code" loading="lazy" />
+          </div>
+          <div class="support-qr-meta">
+            <span class="support-qr-caption">Scan QR or open link</span>
+            <a href="https://buymeacoffee.com/projectnsky" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              Buy Me a Coffee
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+            </a>
+          </div>
+        </div>
+      </aside>
     </div>
   </section>
 
   <!-- ==================== FOOTER ==================== -->
   <footer>
     <div class="container">
-      <div style="font-weight:700;color:#e2e8f0;">NSky (by Alexis Nguyen)</div>
-      <div style="margin-top:6px;display:flex;justify-content:center;align-items:center;gap:16px;flex-wrap:wrap;">
-        <a href="https://discord.gg/M6kJkC5g72" target="_blank" rel="noopener noreferrer" style="color:#a5b4fc;text-decoration:underline;font-weight:600;">Discord Community</a>
-        <span style="opacity:0.35;">&bull;</span>
-        <a href="https://buymeacoffee.com/projectnsky" target="_blank" rel="noopener noreferrer" style="color:#fde047;text-decoration:underline;">buymeacoffee.com/projectnsky</a>
-      </div>
-      <div>
-        <span class="visit-counter-pill" title="Total unique visits">
-          &#128065; Total Visits: <strong id="visit-count">...</strong>
-        </span>
+      <div class="footer-top">
+        <div class="footer-brand">NSky <span>by Alexis Nguyen</span></div>
+        <div class="footer-links">
+          <a href="#options">Download</a>
+          <a href="https://discord.gg/M6kJkC5g72" target="_blank" rel="noopener noreferrer">Discord community</a>
+          <a href="https://buymeacoffee.com/projectnsky" target="_blank" rel="noopener noreferrer">Buy Me a Coffee</a>
+          <span class="visit-readout" title="Total unique visits">Visits <strong id="visit-count">...</strong></span>
+        </div>
       </div>
       <p class="disclaimer">
-        Independent freeware community project. This mod is not made, endorsed, or supported by PMDG, Boeing, or Microsoft. Please do not contact PMDG support regarding this mod.
+        Independent freeware community project. NSky is not affiliated with, endorsed by, or supported by PMDG, Boeing, or Microsoft. Please do not contact PMDG support regarding this add-on.
       </p>
     </div>
   </footer>
 
   <!-- ==================== FULLSCREEN LIGHTBOX ==================== -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
-    <button type="button" class="lb-close" id="lb-close" aria-label="Close">&times;</button>
-    <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous">&#8249;</button>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+    <button type="button" class="lb-close" id="lb-close" aria-label="Close">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <button type="button" class="lb-nav lb-prev" id="lb-prev" aria-label="Previous image">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+    </button>
     <div class="lb-inner">
       <img id="lb-img" src="" alt="Enlarged screenshot" />
       <div class="lb-caption" id="lb-cap"></div>
     </div>
-    <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next">&#8250;</button>
+    <button type="button" class="lb-nav lb-next" id="lb-next" aria-label="Next image">
+      <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+    </button>
   </div>
 
   <script src="app.js"></script>
