@@ -244,8 +244,80 @@
     </div>
   </section>
 
+  <!-- ==================== 3 CABIN LIGHTING THEMES & STARLIGHT ==================== -->
+  <section id="lighting">
+    <div class="container">
+      <div class="section-head">
+        <div class="avionics-kicker">Cabin lighting &amp; Starlight ceiling</div>
+        <h2>Overhead Starlight and three phase-aware lighting scenes</h2>
+        <p>Select each scene below to preview how the PMDG 777 cabin shifts from boarding to overnight cruise. Leave lighting in <strong>Auto</strong> on the CMS to follow flight phases automatically, or select any preset manually.</p>
+      </div>
+
+      <div class="theme-switcher-grid">
+        <div class="theme-cards">
+          <button type="button" class="theme-option active" data-theme="starlight">
+            <span class="theme-swatch-bar starlight-mark" aria-hidden="true"></span>
+            <div>
+              <h4>Starlight ceiling</h4>
+              <p>Overhead starfield configurable in CMS to Auto (cruise and night), Always On, or Off</p>
+            </div>
+          </button>
+
+          <button type="button" class="theme-option" data-theme="midnight">
+            <span class="theme-swatch-bar" aria-hidden="true">
+              <span style="background:#4f46e5"></span>
+              <span style="background:#7e22ce"></span>
+              <span style="background:#cbd5e1"></span>
+            </span>
+            <div>
+              <h4>Midnight Twilight</h4>
+              <p>Deep indigo and muted violet wash built for overnight oceanic cruise</p>
+            </div>
+          </button>
+
+          <button type="button" class="theme-option" data-theme="sunset">
+            <span class="theme-swatch-bar" aria-hidden="true">
+              <span style="background:#d97706"></span>
+              <span style="background:#ea580c"></span>
+              <span style="background:#fde68a"></span>
+            </span>
+            <div>
+              <h4>Golden Sunset</h4>
+              <p>Warm amber sidewall illumination for boarding, meal service, and dusk</p>
+            </div>
+          </button>
+
+          <button type="button" class="theme-option" data-theme="pacific">
+            <span class="theme-swatch-bar" aria-hidden="true">
+              <span style="background:#0d9488"></span>
+              <span style="background:#ca8a04"></span>
+              <span style="background:#fef08a"></span>
+            </span>
+            <div>
+              <h4>Pacific Dusk</h4>
+              <p>Horizon teal and warm gold wash across Business and Economy zones</p>
+            </div>
+          </button>
+        </div>
+
+        <div class="bezel-frame">
+          <div class="bezel-bar">
+            <span class="bezel-bar-left"><span class="status-dot"></span>Boeing 777 cabin · Lighting scene</span>
+            <span class="bezel-bar-hint">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              Inspect
+            </span>
+          </div>
+          <div class="bezel-screen zoomable explorer-aspect" id="theme-preview-wrap">
+            <img id="theme-preview-img" src="assets/images/econ-starlight-wide.jpg" alt="Starlight cabin and lighting theme preview" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ==================== INTERACTIVE CMS EXPLORER ==================== -->
-  <section id="cms">
+  <section class="section-alt" id="cms">
     <div class="container">
       <div class="section-head">
         <div class="avionics-kicker">Galley purser station</div>
@@ -451,78 +523,6 @@
               </div>
             </div>
             <div class="notif-cap" id="cms-notif-cap"></div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ==================== 3 CABIN LIGHTING THEMES & STARLIGHT ==================== -->
-  <section class="section-alt" id="lighting">
-    <div class="container">
-      <div class="section-head">
-        <div class="avionics-kicker">Cabin lighting &amp; Starlight ceiling</div>
-        <h2>Overhead Starlight and three phase-aware lighting scenes</h2>
-        <p>Select each scene below to preview how the PMDG 777 cabin shifts from boarding to overnight cruise. Leave lighting in <strong>Auto</strong> on the CMS to follow flight phases automatically, or select any preset manually.</p>
-      </div>
-
-      <div class="theme-switcher-grid">
-        <div class="theme-cards">
-          <button type="button" class="theme-option active" data-theme="starlight">
-            <span class="theme-swatch-bar starlight-mark" aria-hidden="true"></span>
-            <div>
-              <h4>Starlight ceiling</h4>
-              <p>Overhead starfield configurable in CMS to Auto (cruise and night), Always On, or Off</p>
-            </div>
-          </button>
-
-          <button type="button" class="theme-option" data-theme="midnight">
-            <span class="theme-swatch-bar" aria-hidden="true">
-              <span style="background:#4f46e5"></span>
-              <span style="background:#7e22ce"></span>
-              <span style="background:#cbd5e1"></span>
-            </span>
-            <div>
-              <h4>Midnight Twilight</h4>
-              <p>Deep indigo and muted violet wash built for overnight oceanic cruise</p>
-            </div>
-          </button>
-
-          <button type="button" class="theme-option" data-theme="sunset">
-            <span class="theme-swatch-bar" aria-hidden="true">
-              <span style="background:#d97706"></span>
-              <span style="background:#ea580c"></span>
-              <span style="background:#fde68a"></span>
-            </span>
-            <div>
-              <h4>Golden Sunset</h4>
-              <p>Warm amber sidewall illumination for boarding, meal service, and dusk</p>
-            </div>
-          </button>
-
-          <button type="button" class="theme-option" data-theme="pacific">
-            <span class="theme-swatch-bar" aria-hidden="true">
-              <span style="background:#0d9488"></span>
-              <span style="background:#ca8a04"></span>
-              <span style="background:#fef08a"></span>
-            </span>
-            <div>
-              <h4>Pacific Dusk</h4>
-              <p>Horizon teal and warm gold wash across Business and Economy zones</p>
-            </div>
-          </button>
-        </div>
-
-        <div class="bezel-frame">
-          <div class="bezel-bar">
-            <span class="bezel-bar-left"><span class="status-dot"></span>Boeing 777 cabin · Lighting scene</span>
-            <span class="bezel-bar-hint">
-              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
-              Inspect
-            </span>
-          </div>
-          <div class="bezel-screen zoomable explorer-aspect" id="theme-preview-wrap">
-            <img id="theme-preview-img" src="assets/images/econ-starlight-wide.jpg" alt="Starlight cabin and lighting theme preview" />
           </div>
         </div>
       </div>
