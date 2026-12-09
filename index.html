@@ -213,7 +213,7 @@
     <div class="container split-showcase">
       <div class="bezel-frame">
         <div class="bezel-bar">
-          <span class="bezel-bar-left"><span class="status-dot"></span>Business cabin · Seat 7A console</span>
+          <span class="bezel-bar-left"><span class="status-dot"></span>Business cabin</span>
           <span class="bezel-bar-hint">0:18 loop</span>
         </div>
         <div class="bezel-screen">
@@ -636,62 +636,60 @@
           <ul class="explorer-bullets" id="ife-exp-list"></ul>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- ==================== MOBILE COMPANION (PHONE & TABLET) ==================== -->
-  <section id="mobile">
-    <div class="container">
-      <div class="split-showcase">
-        <div class="bezel-frame">
-          <div class="bezel-bar">
-            <span class="bezel-bar-left">Local Wi-Fi pairing · Device tab</span>
-            <span class="bezel-bar-hint">
-              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
-              Inspect
-            </span>
-          </div>
-          <div class="bezel-screen zoomable explorer-aspect" data-zoom="assets/images/ife-mobile-pair.jpg" data-title="Pair your iPhone, iPad, or Android device over local Wi-Fi via seatback QR code">
-            <img src="assets/images/ife-mobile-pair.jpg" alt="Pair phone or tablet QR code on seatback IFE" loading="lazy" />
-          </div>
-        </div>
-
-        <div class="split-copy">
-          <div class="avionics-kicker">Mobile companion</div>
-          <h2>Connect your phone or tablet via seatback QR code</h2>
-          <p>
-            Open the <strong>Device</strong> tab on any seatback display and scan the QR code from an iPhone, iPad, or Android browser over your local network. No mobile app installation is required, with two modes built in:
-          </p>
-
-          <div class="dual-modes">
-            <div class="mode-box">
-              <div class="mode-kicker">01 · Passenger Mode</div>
-              <h4>Cabin &amp; couch companion</h4>
-              <p>Track the day-night route map and altitude profile, control movies and music, read live news, play 2048 and trivia, and browse dining menus</p>
+      <!-- Mobile Companion (Phone & Tablet QR Pairing) inside Seatback IFE -->
+      <div class="sub-panel" id="mobile">
+        <div class="split-showcase">
+          <div class="bezel-frame">
+            <div class="bezel-bar">
+              <span class="bezel-bar-left">Local Wi-Fi pairing · Device tab</span>
+              <span class="bezel-bar-hint">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                Inspect
+              </span>
             </div>
+            <div class="bezel-screen zoomable explorer-aspect" data-zoom="assets/images/ife-mobile-pair.jpg" data-title="Pair your iPhone, iPad, or Android device over local Wi-Fi via seatback QR code">
+              <img src="assets/images/ife-mobile-pair.jpg" alt="Pair phone or tablet QR code on seatback IFE" loading="lazy" />
+            </div>
+          </div>
 
-            <div class="mode-box">
-              <div class="mode-kicker">02 · Flight Simmer Mode</div>
-              <h4>Flight deck &amp; SimBrief telemetry</h4>
-              <p>Monitor IAS/Mach, winds, fuel on board (FOB), MCP targets, top of descent (T/D), live METAR and TAF, active runways, and SimBrief OFP and ETOPS progress</p>
+          <div class="split-copy">
+            <div class="avionics-kicker">Mobile companion · Device tab</div>
+            <h3>Connect your phone or tablet via seatback QR code</h3>
+            <p>
+              Open the <strong>Device</strong> tab on any seatback display and scan the QR code from an iPhone, iPad, or Android browser over your local network. No mobile app installation is required, with two modes built in:
+            </p>
+
+            <div class="dual-modes">
+              <div class="mode-box">
+                <div class="mode-kicker">01 · Passenger Mode</div>
+                <h4>Cabin &amp; couch companion</h4>
+                <p>Track the day-night route map and altitude profile, control movies and music, read live news, play 2048 and trivia, and browse dining menus</p>
+              </div>
+
+              <div class="mode-box">
+                <div class="mode-kicker">02 · Flight Simmer Mode</div>
+                <h4>Flight deck &amp; SimBrief telemetry</h4>
+                <p>Monitor IAS/Mach, winds, fuel on board (FOB), MCP targets, top of descent (T/D), live METAR and TAF, active runways, and SimBrief OFP and ETOPS progress</p>
+              </div>
             </div>
           </div>
         </div>
-      </div>
 
-      <div class="mobile-phones-head">
-        <h3>Mobile web app screens (dark and light themes)</h3>
-        <span class="mobile-phones-hint">
-          <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
-          Select any screen to inspect full size
-        </span>
+        <div class="mobile-phones-head">
+          <h4>Mobile web app screens (dark and light themes)</h4>
+          <span class="mobile-phones-hint">
+            <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+            Select any screen to inspect full size
+          </span>
+        </div>
+        <div class="phone-strip" id="phone-strip"></div>
       </div>
-      <div class="phone-strip" id="phone-strip"></div>
     </div>
   </section>
 
   <!-- ==================== NSKYAPP COMPANION CUSTOMIZATION ==================== -->
-  <section class="section-alt" id="companion">
+  <section id="companion">
     <div class="container">
       <div class="section-head">
         <div class="avionics-kicker">Windows system tray companion</div>
@@ -746,7 +744,7 @@
   </section>
 
   <!-- ==================== PERFORMANCE & VRAM FOOTPRINT ==================== -->
-  <section id="performance">
+  <section class="section-alt" id="performance">
     <div class="container">
       <div class="section-head">
         <div class="avionics-kicker">Resource footprint</div>
@@ -791,7 +789,7 @@
   </section>
 
   <!-- ==================== UNIFIED VIDEOS & SCREENSHOT GALLERY (COLLAPSIBLE) ==================== -->
-  <section class="section-alt" id="media">
+  <section id="media">
     <div class="container">
       <div class="media-collapse-card" id="media-collapse-card">
         <button
@@ -904,7 +902,7 @@
   </section>
 
   <!-- ==================== NSKYAPP IN WINDOWS TRAY: RUNNING VS SWITCHED OFF ==================== -->
-  <section id="options">
+  <section class="section-alt" id="options">
     <div class="container">
       <div class="section-head">
         <div class="avionics-kicker">Operating modes &amp; download</div>
@@ -1009,7 +1007,7 @@
   </section>
 
   <!-- ==================== COMMUNITY PROJECT & OPTIONAL SUPPORT ==================== -->
-  <section class="section-alt" id="free">
+  <section id="free">
     <div class="container free-support-grid">
       <div class="free-banner">
         <div class="avionics-kicker">Community project</div>
