@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-aircraft="777">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>NSky - For MSFS</title>
-  <meta name="description" content="NSky adds an interactive long-haul cabin to the PMDG 777 in MSFS 2024: deployable Business Class pop-out monitors, a galley Cabin Management System, dynamic cabin lighting with Starlight ceiling, gate-to-gate media, and phone or tablet pairing." />
+  <meta name="description" content="NSky adds an interactive long-haul cabin to the PMDG 777 and the iniBuilds A350 in MSFS 2024: cabin displays, a galley CMS and A350 FAP, dynamic cabin lighting, gate-to-gate media, and phone or tablet pairing." />
   <link rel="icon" type="image/png" href="assets/images/nsky_icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -53,6 +53,17 @@
         </button>
       </div>
     </div>
+
+    <div class="acbar">
+      <div class="container acbar-inner">
+        <span class="acbar-label">Aircraft</span>
+        <div class="acbar-switch" id="ac-switch" role="tablist" aria-label="Aircraft">
+          <button type="button" class="acbar-btn active" data-ac-pick="777" role="tab" aria-selected="true">PMDG 777</button>
+          <button type="button" class="acbar-btn" data-ac-pick="a350" role="tab" aria-selected="false">Airbus A350</button>
+        </div>
+        <span class="acbar-note" id="acbar-note">777-200ER · 777-300ER</span>
+      </div>
+    </div>
   </header>
 
   <!-- ==================== HERO (SCENE) ==================== -->
@@ -68,13 +79,15 @@
       <div class="hero-content">
         <div class="avionics-kicker">
           <span class="status-dot"></span>
-          <span>PMDG 777-200ER &amp; 777-300ER · MSFS 2024</span>
+          <span data-ac="777">PMDG 777-200ER / 300ER · MSFS 2024</span>
+          <span data-ac="a350">iniBuilds A350-900 / 1000 · MSFS 2024</span>
         </div>
 
-        <h1>NSky - PMDG 777 Cabin Enhancements</h1>
+        <h1>NSky - Cabin enhancements for MSFS 2024</h1>
 
         <p class="hero-lead">
-          Deploy Business Class pop-out monitors, operate the galley Cabin Management System, stream gate-to-gate video and music, and pair your phone or tablet over local Wi-Fi
+          <span data-ac="777">Deploy cabin displays, operate the forward galley CMS, stream gate-to-gate video and music, and pair your phone or tablet over local Wi-Fi</span>
+          <span data-ac="a350">Deploy cabin displays, operate the forward galley FAP, stream gate-to-gate video and music, and pair your phone or tablet over local Wi-Fi</span>
         </p>
 
         <div class="hero-actions">
@@ -114,9 +127,11 @@
     <div class="container hero-telemetry-wrap">
       <div class="hero-telemetry" aria-label="Cabin technical specifications">
         <div class="telemetry-cell">
-          <div class="telemetry-lbl">Supported airframes</div>
-          <div class="telemetry-val">777-200ER · 777-300ER</div>
-          <div class="telemetry-sub">772LR package in progress</div>
+          <div class="telemetry-lbl">Active airframe</div>
+          <div class="telemetry-val" data-ac="777">777-200ER · 777-300ER</div>
+          <div class="telemetry-val" data-ac="a350">A350-900 · A350-1000</div>
+          <div class="telemetry-sub" data-ac="777">772LR in progress</div>
+          <div class="telemetry-sub" data-ac="a350">Released</div>
         </div>
         <div class="telemetry-cell">
           <div class="telemetry-lbl">Active GPU memory</div>
@@ -146,18 +161,18 @@
         <p>Every seatback display, galley panel, PA announcement, and cabin lighting scene stays synchronized from gate boarding to touchdown</p>
         <div class="safe-mod-note">
           <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
-          <span><strong>Non-destructive add-on:</strong> NSky does not modify any PMDG files - all original PMDG aircraft files remain completely intact. Everything lives separately in your MSFS <code>Community</code> folder, and removing the add-on restores the original cabin.</span>
+          <span><strong>Non-destructive add-on:</strong> NSky does not modify any PMDG or iniBuilds files - all original aircraft files remain completely intact. Everything lives separately in your MSFS <code>Community</code> folder, and removing the add-on restores the original cabin.</span>
         </div>
       </div>
 
       <div class="pillars-grid">
-        <div class="pillar-card pillar-wide">
+        <div class="pillar-card pillar-wide" data-ac="777">
           <div class="pillar-top">
             <span class="pillar-idx">01 · Business cabin</span>
             <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2"/><line x1="8" y1="20" x2="16" y2="20"/><line x1="12" y1="16" x2="12" y2="20"/></svg>
           </div>
           <h3>Pop-out Business Class monitors</h3>
-          <p>Swing individual monitors out from their side consoles in Business Class, then stow all 40 deployed screens at once from the galley CMS before landing</p>
+          <p>On the 777, swing individual monitors out from their side consoles in Business Class, then stow all 40 deployed screens at once from the galley CMS before landing</p>
         </div>
 
         <div class="pillar-card pillar-wide">
@@ -165,8 +180,12 @@
             <span class="pillar-idx">02 · Forward galley</span>
             <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><line x1="7" y1="8" x2="17" y2="8"/><line x1="7" y1="12" x2="13" y2="12"/><line x1="7" y1="16" x2="15" y2="16"/></svg>
           </div>
-          <h3>Interactive galley CMS</h3>
-          <p>Control passenger IFE power, boarding music, safety video or slideshow briefings, crew PA announcements, doors, 3-zone climate, and potable water and waste tanks</p>
+          <h3>
+            <span data-ac="777">Interactive galley CMS</span>
+            <span data-ac="a350">Galley FAP pages</span>
+          </h3>
+          <p data-ac="777">Control passenger IFE power, boarding music, safety video or slideshow briefings, crew PA announcements, doors, and potable water and waste tanks from the forward galley CMS</p>
+          <p data-ac="a350">Control passenger IFE power, boarding music, safety video or slideshow briefings, crew PA announcements, doors, and potable water and waste tanks from the forward galley FAP</p>
         </div>
 
         <div class="pillar-card">
@@ -174,8 +193,12 @@
             <span class="pillar-idx">03 · Cabin lighting</span>
             <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
           </div>
-          <h3>3 lighting themes &amp; Starlight</h3>
-          <p>Three cabin lighting presets adapt across flight phases alongside an overhead Starlight ceiling with Auto, On, and Off modes</p>
+          <h3>
+            <span data-ac="777">3 lighting themes &amp; Starlight</span>
+            <span data-ac="a350">6 phase-aware lighting scenes</span>
+          </h3>
+          <p data-ac="777">On the 777, three cabin lighting presets adapt across flight phases alongside an overhead Starlight ceiling</p>
+          <p data-ac="a350">Cabin brightness follows the flight phase, from boarding and meal service to night. Auto mode picks the scene, and the FAP lets the crew change it</p>
         </div>
 
         <div class="pillar-card">
@@ -193,7 +216,8 @@
             <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="3 11 22 2 13 21 11 13 3 11"/></svg>
           </div>
           <h3>SimBrief map, news &amp; 8 games</h3>
-          <p>Follow live Boeing 777 telemetry, a day-night moving map, regional flyover notes, arrival weather, live world news, and 8 touch games</p>
+          <p data-ac="777">Follow live 777 telemetry, a day-night moving map, regional flyover notes, arrival weather, live world news, and 8 touch games</p>
+          <p data-ac="a350">Follow live A350 telemetry, a day-night moving map, regional flyover notes, arrival weather, live world news, and 8 touch games</p>
         </div>
 
         <div class="pillar-card">
@@ -209,7 +233,7 @@
   </section>
 
   <!-- ==================== BUSINESS CLASS POP-OUT SCREENS ==================== -->
-  <section class="section-alt" id="business">
+  <section class="section-alt" id="business" data-ac="777">
     <div class="container split-showcase">
       <div class="bezel-frame">
         <div class="bezel-bar">
@@ -224,7 +248,7 @@
       </div>
 
       <div class="split-copy">
-        <div class="avionics-kicker">Business Class cabin</div>
+        <div class="avionics-kicker">Business Class cabin · PMDG 777</div>
         <h2>Deployable pop-out monitors with one-tap crew stow</h2>
         <p>
           In Business Class, monitors do not sit static. Swing your personal display out from its side console for the flight and navigate movies, live maps, and dining by touch.
@@ -252,11 +276,14 @@
   <section id="lighting">
     <div class="container">
       <div class="section-head">
-        <div class="avionics-kicker">Cabin lighting &amp; Starlight ceiling</div>
-        <h2>Overhead Starlight and three phase-aware lighting scenes</h2>
-        <p>Select each scene below to preview how the PMDG 777 cabin shifts from boarding to overnight cruise. Leave lighting in <strong>Auto</strong> on the CMS to follow flight phases automatically, or select any preset manually.</p>
+        <div class="avionics-kicker">Cabin lighting</div>
+        <h2 data-ac="777">Overhead Starlight and three phase-aware lighting scenes</h2>
+        <h2 data-ac="a350">Six cabin lighting scenes that follow the flight phase</h2>
+        <p data-ac="777">Lighting follows the flight on the 777. Select a scene below to preview it in the Economy cabin.</p>
+        <p data-ac="a350">The A350 galley FAP sets the cabin brightness. Six scenes cover the flight, from boarding to the turnaround.</p>
       </div>
 
+      <div data-ac="777">
       <div class="theme-switcher-grid">
         <div class="theme-cards">
           <button type="button" class="theme-option active" data-theme="starlight">
@@ -316,6 +343,61 @@
             <img id="theme-preview-img" src="assets/images/econ-starlight-wide.jpg" alt="Starlight cabin and lighting theme preview" />
           </div>
         </div>
+      </div><!-- /777 lighting pane -->
+      </div><!-- /777 lighting block -->
+
+      <div data-ac="a350">
+        <div class="theme-switcher-grid">
+          <div class="scene-board">
+            <div class="scene-board-head">
+              <div class="ac-card-top">
+                <span class="ac-name">Galley FAP · Cabin Lighting</span>
+                <span class="ac-badge ok">Released</span>
+              </div>
+              <p><b>Auto mode</b> reads engine state, door state, altitude, and local time. The crew can change the scene on the FAP at any time.</p>
+            </div>
+
+            <div class="scene-list">
+              <div class="scene-row">
+                <span class="scene-swatch" style="background:#eaf2ff"></span>
+                <div><h4>Boarding</h4><p>Bright cabin while passengers board</p></div>
+              </div>
+              <div class="scene-row">
+                <span class="scene-swatch" style="background:#f3dcb4"></span>
+                <div><h4>Meal Service</h4><p>Warm white light over the seating zones</p></div>
+              </div>
+              <div class="scene-row">
+                <span class="scene-swatch" style="background:#9ec4e6"></span>
+                <div><h4>Cruise</h4><p>Calm blue-white light for the long sector</p></div>
+              </div>
+              <div class="scene-row">
+                <span class="scene-swatch" style="background:#fff0bd"></span>
+                <div><h4>Take-off / Landing</h4><p>Full brightness for the critical phases</p></div>
+              </div>
+              <div class="scene-row">
+                <span class="scene-swatch" style="background:#2b3a5e"></span>
+                <div><h4>Night</h4><p>Dim blue cabin for the rest period</p></div>
+              </div>
+              <div class="scene-row">
+                <span class="scene-swatch" style="background:#0b0e17"></span>
+                <div><h4>Cabin Off</h4><p>Lights off for the turnaround</p></div>
+              </div>
+            </div>
+          </div>
+
+        <div class="bezel-frame">
+          <div class="bezel-bar">
+            <span class="bezel-bar-left"><span class="status-dot"></span>Airbus A350 FAP · Cabin Lighting</span>
+            <span class="bezel-bar-hint">
+              <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+              Inspect
+            </span>
+          </div>
+          <div class="bezel-screen zoomable ac-shot explorer-aspect" style="aspect-ratio:1162/887" data-zoom="assets/images/a350/fap-cabin-lighting.jpg" data-title="A350 FAP - Cabin Lighting page in Auto mode, with 6 brightness scenes">
+            <img src="assets/images/a350/fap-cabin-lighting.jpg" alt="Airbus A350 galley FAP Cabin Lighting page" loading="lazy" />
+          </div>
+        </div>
+        </div>
       </div>
     </div>
   </section>
@@ -325,13 +407,44 @@
     <div class="container">
       <div class="section-head">
         <div class="avionics-kicker">Galley purser station</div>
-        <h2>Interactive Cabin Management System</h2>
-        <p>Step into the forward galley to manage passenger IFE power, safety briefings, crew PA announcements, lighting, doors, climate, and ground water and waste servicing</p>
+        <h2 data-ac="777">Interactive Cabin Management System</h2>
+        <h2 data-ac="a350">Forward galley FAP pages</h2>
+        <p data-ac="777">Step into the forward galley to manage passenger IFE power, safety briefings, crew PA announcements, lighting, doors, and ground water and waste servicing.</p>
+        <p data-ac="a350">The A350 uses the iniBuilds forward galley FAP. NSky adds its own pages on top and leaves the original FAP files unchanged.</p>
       </div>
 
+      <div class="ac-note" data-ac="a350">
+        <div class="ac-card-top">
+          <span class="ac-name">A350 galley FAP</span>
+          <span class="ac-badge ok">Released</span>
+        </div>
+        <p>NSky adds Cabin Services and Safety Briefing to the iniBuilds FAP. The original FAP files stay unchanged.</p>
+        <ul class="ac-ul">
+          <li><b>Cabin Services:</b> seat IFE on, off and restart, boarding music, and safety video play, stop, mute and volume</li>
+          <li><b>PA announcements:</b> 5 crew announcements that play in the A350 cabin</li>
+          <li><b>Doors, cabin lighting, and water or waste:</b> on the same FAP pages</li>
+        </ul>
+      </div>
+
+      <div class="gallery-grid" data-ac="a350">
+        <div class="gallery-item" data-zoom="assets/images/a350/fap-cabin-services.jpg" data-title="A350 FAP - Cabin Services page: seat IFE power, boarding music, safety briefing, and crew PA">
+          <img src="assets/images/a350/fap-cabin-services.jpg" alt="A350 galley FAP Cabin Services page" loading="lazy" />
+          <div class="gallery-cap">Cabin Services — seat IFE power, boarding music, safety briefing, and crew PA</div>
+        </div>
+        <div class="gallery-item" data-zoom="assets/images/a350/fap-cabin-lighting.jpg" data-title="A350 FAP - Cabin Lighting page in Auto mode, with 6 brightness scenes">
+          <img src="assets/images/a350/fap-cabin-lighting.jpg" alt="A350 galley FAP Cabin Lighting page" loading="lazy" />
+          <div class="gallery-cap">Cabin Lighting — Auto mode with 6 brightness scenes</div>
+        </div>
+        <div class="gallery-item" data-zoom="assets/images/a350/fap-water-waste.jpg" data-title="A350 FAP - potable water and waste tanks, with ground service">
+          <img src="assets/images/a350/fap-water-waste.jpg" alt="A350 galley FAP Water and Waste page" loading="lazy" />
+          <div class="gallery-cap">Water / Waste — potable water and waste tanks with ground service</div>
+        </div>
+      </div>
+
+      <div data-ac="777">
       <div class="segmented-bar" id="cms-tab-bar" role="tablist" aria-label="Cabin Management System screens"></div>
 
-      <div class="explorer-card">
+      <div class="explorer-card" data-ac="777">
         <div class="bezel-frame">
           <div class="bezel-bar">
             <span class="bezel-bar-left"><span class="status-dot"></span>Galley CMS · Purser terminal</span>
@@ -352,7 +465,7 @@
       </div>
 
       <!-- CMS PA, Safety Video & IFE Power Live Feature Video -->
-      <div class="sub-panel">
+      <div class="sub-panel" data-ac="777">
         <div class="cms-video-grid">
           <div class="bezel-frame">
             <div class="bezel-bar">
@@ -378,7 +491,7 @@
         <div class="sub-panel-head">
           <div class="avionics-kicker">Safety briefing logic</div>
           <h3>Airline safety video with automatic slideshow fallback</h3>
-          <p>When a safety video is present in your active airline profile, all cabin screens play that video, and the <strong>Auto / Manual</strong> setting in the NSkyApp web dashboard lets you launch it automatically on pushback or trigger it from the CMS. When no custom video is assigned, the cabin automatically displays the built-in <strong>Safety Slideshow</strong> briefing.</p>
+          <p>When a safety video is present in your active airline profile, all cabin screens play that video, and the <strong>Auto / Manual</strong> setting in the NSkyApp web dashboard lets you launch it automatically on pushback, or trigger it from the galley CMS or FAP. When no custom video is assigned, the cabin automatically displays the built-in <strong>Safety Slideshow</strong> briefing.</p>
         </div>
 
         <div class="safety-modes-grid">
@@ -413,7 +526,7 @@
       </div>
 
       <!-- Cockpit Door & ACP PA Knob Acoustic Realism -->
-      <div class="sub-panel">
+      <div class="sub-panel" data-ac="777">
         <div class="pa-acoustics-grid">
           <div class="bezel-frame">
             <div class="bezel-bar">
@@ -469,7 +582,7 @@
       </div>
 
       <!-- CMS Notification & Alert Color System -->
-      <div class="sub-panel">
+      <div class="sub-panel" data-ac="777">
         <div class="sub-panel-head">
           <div class="avionics-kicker">Crew status &amp; alert indicators</div>
           <h3>Red critical alerts and amber service indicators</h3>
@@ -530,6 +643,7 @@
           </div>
         </div>
       </div>
+      </div><!-- /777 CMS pane -->
     </div>
   </section>
 
@@ -640,7 +754,7 @@
       <!-- Mobile Companion (Phone & Tablet QR Pairing) inside Seatback IFE -->
       <div class="sub-panel" id="mobile">
         <div class="split-showcase">
-          <div class="bezel-frame">
+          <div class="bezel-frame" data-ac="777">
             <div class="bezel-bar">
               <span class="bezel-bar-left">Local Wi-Fi pairing · Device tab</span>
               <span class="bezel-bar-hint">
@@ -650,6 +764,18 @@
             </div>
             <div class="bezel-screen zoomable explorer-aspect" data-zoom="assets/images/ife-mobile-pair.jpg" data-title="Pair your iPhone, iPad, or Android device over local Wi-Fi via seatback QR code">
               <img src="assets/images/ife-mobile-pair.jpg" alt="Pair phone or tablet QR code on seatback IFE" loading="lazy" />
+            </div>
+          </div>
+          <div class="bezel-frame" data-ac="a350">
+            <div class="bezel-bar">
+              <span class="bezel-bar-left">Local Wi-Fi pairing · Device tab</span>
+              <span class="bezel-bar-hint">
+                <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 3 21 3 21 9"/><polyline points="9 21 3 21 3 15"/><line x1="21" y1="3" x2="14" y2="10"/><line x1="3" y1="21" x2="10" y2="14"/></svg>
+                Inspect
+              </span>
+            </div>
+            <div class="bezel-screen zoomable explorer-aspect ac-shot" style="aspect-ratio:1600/934" data-zoom="assets/images/a350/ife-pair-device.jpg" data-title="A350 seatback IFE - QR code to pair a phone or tablet over local Wi-Fi">
+              <img src="assets/images/a350/ife-pair-device.jpg" alt="A350 seatback IFE QR code to pair a phone or tablet" loading="lazy" />
             </div>
           </div>
 
@@ -757,7 +883,8 @@
           <div>
             <div class="perf-kicker">Active GPU VRAM in flight</div>
             <div class="perf-big">25–45 <span class="unit">MB</span></div>
-            <p class="perf-sub">Combined live GPU memory across all deployed Business Class monitors, Economy seatback screens, bulkhead displays, and the forward galley CMS</p>
+            <p class="perf-sub" data-ac="777">Combined live GPU memory across all deployed Business Class monitors, Economy seatback screens, bulkhead displays, and the forward galley CMS</p>
+            <p class="perf-sub" data-ac="a350">Combined live GPU memory across the Economy seatback screens, the bulkhead displays, and the forward galley FAP</p>
           </div>
 
           <div class="vram-meter" aria-label="VRAM share of an 8 GB graphics card">
@@ -775,7 +902,7 @@
           <div class="perf-stat-card">
             <div class="perf-kicker">MSFS Community packages</div>
             <div class="perf-stat-figure">4.7–5.8 MB</div>
-            <p class="perf-sub">Total cabin and CMS package size inside your MSFS Community folder (<code>Base</code> + <code>77W</code> / <code>77ER</code>)</p>
+            <p class="perf-sub">Total cabin and CMS package size inside your MSFS Community folder (<code>Base</code> + <code>77W</code> / <code>77ER</code> / <code>A350</code>)</p>
           </div>
 
           <div class="perf-stat-card">
@@ -800,9 +927,13 @@
           aria-controls="media-collapse-body"
         >
           <div class="section-head">
-            <div class="avionics-kicker">Walkthroughs &amp; captures · 4 videos · 25 photos</div>
+            <div class="avionics-kicker">
+              <span data-ac="777">Walkthroughs &amp; captures · 4 videos · 25 photos</span>
+              <span data-ac="a350">In-sim captures · 13 photos</span>
+            </div>
             <h2>Videos and screenshot gallery</h2>
-            <p>Click to view unedited in-sim footage from inside the PMDG 777 cabin and 25 full-resolution captures filtered by system</p>
+            <p data-ac="777">Click to view unedited in-sim footage and 25 full-resolution 777 captures. Filter by system, then step through any photo full size</p>
+            <p data-ac="a350">Click to view 13 full-resolution A350 captures. Filter by system, then step through any photo full size</p>
           </div>
 
           <span class="media-collapse-pill">
@@ -817,12 +948,14 @@
               <button type="button" class="media-mode-btn active" data-media-tab="videos">
                 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polygon points="6 3 20 12 6 21 6 3"/></svg>
                 Video walkthroughs
-                <span class="tab-count">4</span>
+                <span class="tab-count" data-ac="777">4</span>
+                <span class="tab-count" data-ac="a350">0</span>
               </button>
               <button type="button" class="media-mode-btn" data-media-tab="gallery">
                 <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"/></svg>
                 Photo gallery
-                <span class="tab-count">25</span>
+                <span class="tab-count" data-ac="777">25</span>
+                <span class="tab-count" data-ac="a350">13</span>
               </button>
             </div>
           </div>
@@ -830,7 +963,7 @@
           <!-- Pane 1: Videos -->
           <div id="media-pane-videos">
             <div class="video-grid">
-              <div class="video-card">
+              <div class="video-card" data-ac="777">
                 <video controls preload="none" poster="assets/posters/ife-walkthrough.jpg">
                   <source src="assets/videos/ife-walkthrough.mp4" type="video/mp4" />
                 </video>
@@ -843,7 +976,7 @@
                 </div>
               </div>
 
-              <div class="video-card">
+              <div class="video-card" data-ac="777">
                 <video controls preload="none" poster="assets/posters/cms-walkthrough.jpg">
                   <source src="assets/videos/cms-walkthrough.mp4" type="video/mp4" />
                 </video>
@@ -856,7 +989,7 @@
                 </div>
               </div>
 
-              <div class="video-card">
+              <div class="video-card" data-ac="777">
                 <video controls preload="none" poster="assets/posters/cabin-lighting.jpg">
                   <source src="assets/videos/cabin-lighting.mp4" type="video/mp4" />
                 </video>
@@ -869,7 +1002,7 @@
                 </div>
               </div>
 
-              <div class="video-card">
+              <div class="video-card" data-ac="777">
                 <video controls preload="none" poster="assets/posters/business-popout.jpg">
                   <source src="assets/videos/business-popout.mp4" type="video/mp4" />
                 </video>
@@ -882,17 +1015,20 @@
                 </div>
               </div>
             </div>
+            <p class="gal-count" data-ac="a350">No A350 video walkthroughs yet. The photo gallery holds 13 A350 captures.</p>
           </div>
 
           <!-- Pane 2: Photo Gallery -->
           <div id="media-pane-gallery" hidden>
-            <div class="segmented-bar" role="tablist" aria-label="Gallery category filter">
+            <div class="segmented-bar gal-cat-bar" role="tablist" aria-label="Gallery category filter">
               <button type="button" class="tab-btn active" data-gal-filter="all">All photos</button>
-              <button type="button" class="tab-btn" data-gal-filter="cabin">Cabin &amp; Business Class</button>
-              <button type="button" class="tab-btn" data-gal-filter="cms">CMS &amp; lighting</button>
-              <button type="button" class="tab-btn" data-gal-filter="ife">Seatback IFE</button>
-              <button type="button" class="tab-btn" data-gal-filter="app">NSkyApp &amp; mobile</button>
+              <button type="button" class="tab-btn" data-gal-filter="cabin">Cabin</button>
+              <button type="button" class="tab-btn" data-gal-filter="cms">CMS / FAP</button>
+              <button type="button" class="tab-btn" data-gal-filter="ife">Seat IFE</button>
+              <button type="button" class="tab-btn" data-gal-filter="app">App &amp; mobile</button>
             </div>
+
+            <p class="gal-count" id="gal-count"></p>
 
             <div class="gallery-grid" id="gallery-grid"></div>
           </div>
@@ -944,7 +1080,8 @@
             </li>
             <li>
               <span class="opt-ic yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span><strong>All core in-sim systems:</strong> Pop-out Business Class monitors, galley CMS, 3 lighting scenes, Starlight, water and waste, moving map, news, and 8 games</span>
+              <span data-ac="777"><strong>All core in-sim systems:</strong> Pop-out Business Class monitors, galley CMS, 3 lighting scenes, Starlight, water and waste, moving map, news, and 8 games</span>
+              <span data-ac="a350"><strong>All core in-sim systems:</strong> Galley FAP pages, 6 lighting scenes, water and waste, moving map, news, and 8 games</span>
             </li>
           </ul>
         </div>
@@ -955,13 +1092,14 @@
             <span>NSkyApp exited / not running</span>
           </div>
           <h3>Standalone in-sim mode</h3>
-          <p class="option-sub">Core Boeing 777 cabin displays and galley controls remain functional inside MSFS 2024 while companion-bridged media features pause.</p>
+          <p class="option-sub">Core cabin displays and galley controls remain functional inside MSFS 2024 while companion-bridged media features pause.</p>
 
           <div class="opt-group-title">Remains active inside MSFS 2024</div>
           <ul class="opt-list">
             <li>
               <span class="opt-ic yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
-              <span>Pop-out Business Class screens, CMS lighting (3 scenes + Starlight), doors and climate, and water and waste servicing</span>
+              <span data-ac="777">Pop-out Business Class screens, CMS lighting (3 scenes + Starlight), doors and climate, and water and waste servicing</span>
+              <span data-ac="a350">FAP pages, 6 lighting scenes, doors and climate, and water and waste servicing</span>
             </li>
             <li>
               <span class="opt-ic yes"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
@@ -995,8 +1133,12 @@
       <div class="single-download-box">
         <div>
           <h3>Download NSkyApp for MSFS 2024</h3>
-          <p>Installs <strong>NSkyApp</strong> and the MSFS 2024 Community cabin packages automatically</p>
-          <span class="download-meta">NSkyApp_Setup.exe · 21.8 MB · Supports PMDG 777-200ER &amp; 777-300ER (772LR in progress)</span>
+          <p>Installs <strong>NSkyApp</strong> and the MSFS 2024 Community cabin packages automatically. One installer, for both aircraft.</p>
+          <span class="download-meta">NSkyApp_Setup.exe · 21.8 MB</span>
+          <div class="ac-dl-rows">
+            <div class="ac-dl-row" data-ac="777"><span class="ac-badge ok">Released</span><span>PMDG 777-200ER &amp; 777-300ER · 772LR in progress</span></div>
+            <div class="ac-dl-row" data-ac="a350"><span class="ac-badge ok">Released</span><span>iniBuilds A350-900 &amp; A350-1000</span></div>
+          </div>
         </div>
         <a href="https://github.com/projectnsky/nskyweb/releases/latest/download/NSkyApp_Setup.exe" class="btn btn-primary" rel="noopener noreferrer">
           <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
@@ -1068,7 +1210,7 @@
         </div>
       </div>
       <p class="disclaimer">
-        Independent freeware community project. NSky is not affiliated with, endorsed by, or supported by PMDG, Boeing, or Microsoft. Please do not contact PMDG support regarding this add-on.
+        Independent freeware community project. NSky is not affiliated with, endorsed by, or supported by PMDG, iniBuilds, Boeing, Airbus, or Microsoft. Please do not contact PMDG support regarding this add-on.
       </p>
     </div>
   </footer>

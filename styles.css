@@ -356,7 +356,7 @@ strong {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  padding: 128px 0 40px;
+  padding: 170px 0 40px;
   background-color: var(--bg-base);
   border-bottom: 1px solid var(--hairline);
   overflow: hidden;
@@ -512,7 +512,7 @@ strong {
 section {
   padding: 96px 0;
   position: relative;
-  scroll-margin-top: 64px;
+  scroll-margin-top: 106px;
 }
 
 .section-alt {
@@ -1265,9 +1265,77 @@ section {
   color: var(--text-secondary);
 }
 
+/* A350 lighting: scene list beside the FAP photo */
+.scene-board {
+  display: grid;
+  gap: 12px;
+}
+
+.scene-board-head {
+  background-color: var(--bg-card);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  padding: 18px 20px;
+}
+
+.scene-board-head .ac-card-top {
+  margin-bottom: 8px;
+}
+
+.scene-board-head p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 20px;
+  color: var(--text-secondary);
+}
+
+.scene-board-head p b {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.scene-list {
+  display: grid;
+  gap: 10px;
+}
+
+.scene-row {
+  display: grid;
+  grid-template-columns: 36px minmax(0, 1fr);
+  align-items: center;
+  gap: 16px;
+  background-color: var(--bg-card);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  padding: 11px 20px;
+}
+
+.scene-row h4 {
+  margin: 0 0 2px;
+  font-size: 14px;
+  line-height: 19px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.scene-row p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 18px;
+  color: var(--text-muted);
+}
+
+.scene-swatch {
+  display: block;
+  width: 36px;
+  height: 24px;
+  border-radius: var(--r-xs);
+  border: 1px solid var(--hairline-strong);
+}
+
 /* ==================== MOBILE COMPANION ==================== */
 #mobile {
-  scroll-margin-top: 84px;
+  scroll-margin-top: 126px;
 }
 
 .dual-modes {
@@ -2233,7 +2301,7 @@ footer {
     height: 56px;
   }
   .nav-links {
-    top: 56px;
+    top: 98px;
     padding: 12px 16px 20px;
   }
   .nav-cta {
@@ -2241,10 +2309,24 @@ footer {
   }
   section {
     padding: 64px 0;
+    scroll-margin-top: 98px;
+  }
+  #mobile {
+    scroll-margin-top: 110px;
+  }
+  .acbar-inner {
+    height: 42px;
+    gap: 10px;
+  }
+  .acbar-note {
+    display: none;
+  }
+  .acbar-label {
+    display: none;
   }
   .hero {
     min-height: auto;
-    padding: 88px 0 28px;
+    padding: 130px 0 28px;
   }
   .hero-main {
     gap: 24px;
@@ -2403,4 +2485,263 @@ footer {
     flex-direction: column;
     align-items: flex-start;
   }
+}
+
+/* ==================== AIRCRAFT BAR (one toggle for the whole page) ==================== */
+.acbar {
+  border-top: 1px solid var(--hairline);
+  background-color: rgba(8, 10, 15, 0.92);
+}
+
+.acbar-inner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 42px;
+}
+
+.acbar-label {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.acbar-switch {
+  display: inline-flex;
+  gap: 4px;
+  padding: 3px;
+  background-color: var(--bg-base);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+}
+
+.acbar-btn {
+  appearance: none;
+  border: 0;
+  background-color: transparent;
+  color: var(--text-secondary);
+  font-size: 12.5px;
+  line-height: 18px;
+  font-weight: 500;
+  padding: 4px 12px;
+  border-radius: var(--r-sm);
+  cursor: pointer;
+  white-space: nowrap;
+  transition: color var(--dur-fast) var(--ease), background-color var(--dur-fast) var(--ease);
+}
+
+.acbar-btn:hover {
+  color: var(--text-primary);
+  background-color: var(--bg-raised);
+}
+
+.acbar-btn.active {
+  background-color: var(--accent);
+  color: #06121a;
+  font-weight: 600;
+}
+
+.acbar-note {
+  margin-left: auto;
+  min-width: 0;
+  max-width: 45%;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--text-muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Show only the blocks of the selected aircraft */
+[data-aircraft="777"] [data-ac="a350"],
+[data-aircraft="a350"] [data-ac="777"] {
+  display: none !important;
+}
+
+/* ==================== AIRCRAFT LAYER (777 / A350) ==================== */
+.ac-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.ac-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  transition: border-color var(--dur-fast) var(--ease);
+}
+
+.ac-card:hover {
+  border-color: var(--hairline-strong);
+}
+
+.ac-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.ac-name {
+  font-size: 18px;
+  line-height: 26px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.ac-badge {
+  display: inline-flex;
+  align-items: center;
+  height: 22px;
+  padding: 0 9px;
+  border-radius: 999px;
+  border: 1px solid var(--hairline-strong);
+  background-color: var(--bg-raised);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.ac-badge.ok {
+  color: var(--sem-green);
+  border-color: rgba(76, 195, 138, 0.35);
+  background-color: rgba(76, 195, 138, 0.10);
+}
+
+.ac-sub {
+  margin: 0 0 16px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.ac-ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: grid;
+  gap: 8px;
+}
+
+.ac-ul li {
+  position: relative;
+  padding-left: 18px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.ac-ul li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--accent);
+  opacity: 0.7;
+}
+
+.ac-ul li b {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.ac-card-actions {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.ac-note {
+  background-color: var(--bg-card);
+  border: 1px solid var(--hairline);
+  border-radius: var(--r-md);
+  padding: 26px;
+  max-width: 760px;
+}
+
+.ac-note p {
+  margin: 0 0 16px;
+  color: var(--text-secondary);
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.ac-note .ac-ul {
+  margin-bottom: 0;
+}
+
+.ac-note + .gallery-grid {
+  margin-top: 16px;
+}
+
+.ac-dl-rows {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.ac-dl-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+
+@media (max-width: 860px) {
+  .ac-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .ac-card,
+  .ac-note {
+    padding: 22px;
+  }
+  .ac-card-top {
+    flex-wrap: wrap;
+  }
+}
+
+/* A350 screenshots: show the whole panel instead of a crop */
+.ac-shot,
+.gallery-item[data-ac="a350"] img {
+  background-color: #05080e;
+}
+
+.ac-shot img,
+.gallery-item[data-ac="a350"] img {
+  object-fit: contain;
+}
+
+/* A350 FAP photos show their own ratio, so the bezel has no dark side bars.
+   The screen element carries the matching aspect-ratio inline. */
+.ac-shot.explorer-aspect img {
+  aspect-ratio: auto;
+  height: 100%;
+}
+
+.gal-cat-bar {
+  margin-top: 10px;
+}
+
+.gal-count {
+  margin: 12px 0 16px;
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
 }

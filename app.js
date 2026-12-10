@@ -69,6 +69,7 @@ const IFE_TABS = [
     title: "Airline seatback home dashboard",
     desc: "Each passenger display wakes from the airline welcome screen into a structured home view combining route progress, media, news, dining, and games",
     img: "assets/images/ife-home-bento.jpg",
+    imgA350: "assets/images/a350/ife-home.jpg",
     bullets: [
       "Live origin-to-destination progress bar and arrival weather summary",
       "Direct entry cards for cinema, music playlists, world news, and seatback games",
@@ -79,8 +80,9 @@ const IFE_TABS = [
     id: "flight",
     label: "Flight info & map",
     title: "Flight telemetry, moving map, and destination guide",
-    desc: "Driven by live Boeing 777 telemetry and your SimBrief flight plan across four flight information views",
+    desc: "Driven by live aircraft telemetry and your SimBrief flight plan across four flight information views",
     img: "assets/images/ife-flight-data.jpg",
+    imgA350: "assets/images/a350/ife-moving-map.jpg",
     bullets: [
       "Flight Data: live heading, altitude, ground speed, outside air temperature, time flown, and time remaining",
       "Moving Map: SimBrief route plotted over a live day-night solar terminator",
@@ -94,6 +96,7 @@ const IFE_TABS = [
     title: "Cabin bulkhead monitors and arrival briefings",
     desc: "Cabin wall monitors cycle automatically through route progress, moving maps, and destination weather briefings",
     img: "assets/images/ife-bulkhead-destination.jpg",
+    imgA350: "assets/images/a350/bulkhead-arrival.jpg",
     bullets: [
       "Hands-free Flight Info rotation formatted for cabin bulkhead displays",
       "Destination photography, currency, time zone offset, and multi-day forecast",
@@ -106,6 +109,7 @@ const IFE_TABS = [
     title: "Live news reader at cruise altitude",
     desc: "Browse live headlines and full articles on the seatback display across six editorial desks",
     img: "assets/images/ife-world-news.jpg",
+    imgA350: "assets/images/a350/ife-world-news.jpg",
     bullets: [
       "Desks for Daily Brief, World, Business & Economy, Science & Tech, Health, and Sport",
       "Includes featured lead story, most-read list, and historical notes",
@@ -118,6 +122,7 @@ const IFE_TABS = [
     title: "Eight built-in touch games",
     desc: "Pass long oceanic sectors with eight touch games running natively on the seatback display",
     img: "assets/images/ife-games.jpg",
+    imgA350: "assets/images/a350/ife-games.jpg",
     bullets: [
       "Flight Wordle (5-letter aviation word puzzle) and 10-question Aviation Quiz",
       "2048 number puzzle and Storm-Cell Minesweeper",
@@ -126,12 +131,12 @@ const IFE_TABS = [
   },
   {
     id: "onboard",
-    label: "Dining & 777 specs",
-    title: "Inflight dining menu and Boeing 777 reference",
-    desc: "Browse meal and beverage courses, send cabin service requests, and read variant-specific Boeing 777 specifications",
+    label: "Dining & aircraft specs",
+    title: "Inflight dining menu and aircraft reference",
+    desc: "Browse meal and beverage courses, send cabin service requests, and read variant-specific specifications for the 777 or the A350",
     img: "assets/images/ife-aircraft.jpg",
     bullets: [
-      "Adapts airframe dimensions and engine data to the active Boeing 777 variant",
+      "Adapts airframe dimensions, engine data, and range to the active variant: 777-200ER, 777-300ER, A350-900, or A350-1000",
       "Main courses, beverages, and snacks with crew request dispatch",
       "Quick controls for seat reading light, flight attendant call, auto-brightness, and volume"
     ]
@@ -235,7 +240,22 @@ const GALLERY_ITEMS = [
   { cat: "app", src: "assets/images/nskyapp-airlines.jpg", title: "NSkyApp — per-airline logo, accent color, safety video, and PA audio" },
   { cat: "app", src: "assets/images/nskyapp-library.jpg", title: "NSkyApp — drag-and-drop local movies and music library" },
   { cat: "app", src: "assets/images/nskyapp-settings.jpg", title: "NSkyApp — safety briefing rules, package repair, and mobile QR" },
-  { cat: "app", src: "assets/images/mobile-simmer-flight.jpg", title: "Mobile companion — Flight Simmer Mode" }
+  { cat: "app", src: "assets/images/mobile-simmer-flight.jpg", title: "Mobile companion — Flight Simmer Mode" },
+
+  // Airbus A350
+  { cat: "cabin", ac: "a350", src: "assets/images/a350/cabin-business-night.jpg", title: "A350 Business Class cabin at night with the seat displays on" },
+  { cat: "cabin", ac: "a350", src: "assets/images/a350/cabin-economy-night.jpg", title: "A350 Economy cabin at night with seatback IFE and welcome screens" },
+  { cat: "cabin", ac: "a350", src: "assets/images/a350/flight-deck-pedestal.jpg", title: "A350 flight deck pedestal and MCDU keyboards" },
+  { cat: "cms", ac: "a350", src: "assets/images/a350/fap-cabin-lighting.jpg", title: "A350 FAP — Cabin Lighting page with Auto mode and 6 brightness scenes" },
+  { cat: "cms", ac: "a350", src: "assets/images/a350/fap-cabin-services.jpg", title: "A350 FAP — Cabin Services page: seat IFE, boarding music, safety briefing, and PA" },
+  { cat: "cms", ac: "a350", src: "assets/images/a350/fap-water-waste.jpg", title: "A350 FAP — potable water and waste tanks with ground service" },
+  { cat: "ife", ac: "a350", src: "assets/images/a350/ife-home.jpg", title: "A350 seatback IFE — passenger home dashboard" },
+  { cat: "ife", ac: "a350", src: "assets/images/a350/ife-moving-map.jpg", title: "A350 seatback IFE — moving map over North America" },
+  { cat: "ife", ac: "a350", src: "assets/images/a350/ife-games.jpg", title: "A350 seatback IFE — 8 built-in touch games" },
+  { cat: "ife", ac: "a350", src: "assets/images/a350/ife-world-news.jpg", title: "A350 seatback IFE — live world news reader" },
+  { cat: "ife", ac: "a350", src: "assets/images/a350/ife-pair-device.jpg", title: "A350 seatback IFE — QR code to pair a phone or tablet" },
+  { cat: "ife", ac: "a350", src: "assets/images/a350/bulkhead-arrival.jpg", title: "A350 bulkhead monitor — destination guide before arrival" },
+  { cat: "ife", ac: "a350", src: "assets/images/a350/bulkhead-moving-map.jpg", title: "A350 bulkhead monitor — live moving map" }
 ];
 
 document.addEventListener("DOMContentLoaded", () => {
@@ -287,12 +307,19 @@ document.addEventListener("DOMContentLoaded", () => {
   const lb = document.getElementById("lightbox");
   const lbImg = document.getElementById("lb-img");
   const lbCap = document.getElementById("lb-cap");
-  let lbList = GALLERY_ITEMS.map((g) => ({ src: g.src, title: g.title }));
+  let lbList = [];
   let lbIndex = 0;
 
   function openLightbox(src, title, customList) {
     if (customList && customList.length) {
       lbList = customList;
+    } else {
+      // Step through the zoomable images that are visible on the current aircraft page
+      const visible = Array.prototype.slice
+        .call(document.querySelectorAll("[data-zoom]"))
+        .filter((el) => el.offsetParent !== null)
+        .map((el) => ({ src: el.getAttribute("data-zoom"), title: el.getAttribute("data-title") || "" }));
+      if (visible.length) lbList = visible;
     }
     const found = lbList.findIndex((x) => x.src === src);
     lbIndex = found >= 0 ? found : 0;
@@ -345,6 +372,18 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   });
 
+  // One aircraft for the whole page: the bar under the logo picks it
+  const AC_NOTE = { "777": "777-200ER · 777-300ER", "a350": "A350-900 · A350-1000" };
+  const acPickBtns = document.querySelectorAll("[data-ac-pick]");
+  const acNote = document.getElementById("acbar-note");
+  let aircraft = "777";
+  try {
+    const savedAc = localStorage.getItem("nsky_aircraft");
+    if (savedAc === "777" || savedAc === "a350") aircraft = savedAc;
+  } catch (e) {}
+  const urlAc = new URLSearchParams(location.search).get("ac");
+  if (urlAc === "777" || urlAc === "a350") aircraft = urlAc;
+
   // Reusable Tab Explorer builder
   function mountExplorer(tabs, barId, imgId, titleId, descId, listId, wrapId) {
     const bar = document.getElementById(barId);
@@ -355,15 +394,26 @@ document.addEventListener("DOMContentLoaded", () => {
     const wrap = document.getElementById(wrapId);
     if (!bar) return;
 
-    let current = tabs[0];
+    let current = null;
+
+    // Tabs with an A350 capture show an A350 screen on the A350 page
+    function tabsForAircraft() {
+      return aircraft === "a350" ? tabs.filter((t) => t.imgA350) : tabs;
+    }
+    function imgFor(t) {
+      if (!t) return "";
+      return aircraft === "a350" && t.imgA350 ? t.imgA350 : t.img;
+    }
+
     function selectTab(t) {
+      if (!t) return;
       current = t;
       bar.querySelectorAll(".tab-btn").forEach((b) => {
         const active = b.dataset.id === t.id;
         b.classList.toggle("active", active);
         b.setAttribute("aria-selected", active ? "true" : "false");
       });
-      img.src = t.img;
+      img.src = imgFor(t);
       img.alt = t.title;
       title.textContent = t.title;
       desc.textContent = t.desc;
@@ -375,31 +425,41 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     }
 
-    tabs.forEach((t, idx) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.role = "tab";
-      btn.className = "tab-btn" + (idx === 0 ? " active" : "");
-      btn.dataset.id = t.id;
-      btn.setAttribute("aria-selected", idx === 0 ? "true" : "false");
-      btn.textContent = t.label;
-      btn.addEventListener("click", () => selectTab(t));
-      bar.appendChild(btn);
-    });
+        function build() {
+      const list = tabsForAircraft();
+      bar.innerHTML = "";
+      list.forEach((t, idx) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.role = "tab";
+        btn.className = "tab-btn" + (idx === 0 ? " active" : "");
+        btn.dataset.id = t.id;
+        btn.setAttribute("aria-selected", idx === 0 ? "true" : "false");
+        btn.textContent = t.label;
+        btn.addEventListener("click", () => selectTab(t));
+        bar.appendChild(btn);
+      });
+      const keep = list.find((t) => current && t.id === current.id) || list[0];
+      if (keep) selectTab(keep);
+    }
 
     bindZoomable(wrap, () => {
+      const list = tabsForAircraft();
+      const t = current || list[0];
+      if (!t) return;
       openLightbox(
-        current.img,
-        current.title,
-        tabs.map((x) => ({ src: x.img, title: x.title }))
+        imgFor(t),
+        t.title,
+        list.map((x) => ({ src: imgFor(x), title: x.title }))
       );
     });
 
-    selectTab(tabs[0]);
+    build();
+    return { rebuild: build };
   }
 
-  mountExplorer(CMS_TABS, "cms-tab-bar", "cms-exp-img", "cms-exp-title", "cms-exp-desc", "cms-exp-list", "cms-exp-wrap");
-  mountExplorer(IFE_TABS, "ife-tab-bar", "ife-exp-img", "ife-exp-title", "ife-exp-desc", "ife-exp-list", "ife-exp-wrap");
+  const cmsExplorer = mountExplorer(CMS_TABS, "cms-tab-bar", "cms-exp-img", "cms-exp-title", "cms-exp-desc", "cms-exp-list", "cms-exp-wrap");
+  const ifeExplorer = mountExplorer(IFE_TABS, "ife-tab-bar", "ife-exp-img", "ife-exp-title", "ife-exp-desc", "ife-exp-list", "ife-exp-wrap");
 
   // 3 Cabin Lighting Theme Switcher
   const themeImg = document.getElementById("theme-preview-img");
@@ -477,25 +537,44 @@ document.addEventListener("DOMContentLoaded", () => {
   // Filterable Screenshot Gallery
   const galGrid = document.getElementById("gallery-grid");
   const galFilters = document.querySelectorAll("[data-gal-filter]");
-  function renderGallery(filter) {
-    const items = filter === "all" ? GALLERY_ITEMS : GALLERY_ITEMS.filter((x) => x.cat === filter);
+  const galCount = document.getElementById("gal-count");
+  let galCat = "all";
+  function renderGallery() {
+    const items = GALLERY_ITEMS.filter(
+      (x) => (x.ac || "777") === aircraft && (galCat === "all" || x.cat === galCat)
+    );
+    galFilters.forEach((btn) => {
+      const cat = btn.getAttribute("data-gal-filter");
+      const n = GALLERY_ITEMS.filter(
+        (x) => (x.ac || "777") === aircraft && (cat === "all" || x.cat === cat)
+      ).length;
+      btn.hidden = n === 0;
+    });
     galGrid.innerHTML = "";
     const listForLb = items.map((x) => ({ src: x.src, title: x.title }));
     items.forEach((item) => {
       const card = document.createElement("div");
       card.className = "gallery-item";
-      card.innerHTML = `<img src="${item.src}" alt="${item.title}" loading="lazy"><div class="gallery-cap">${item.title}</div>`;
+      if (item.ac === "a350") card.setAttribute("data-ac", "a350");
+      card.innerHTML =
+        `<img src="${item.src}" alt="${item.title}" loading="lazy">` +
+        `<div class="gallery-cap">${item.title}</div>`;
       bindZoomable(card, () => openLightbox(item.src, item.title, listForLb));
       galGrid.appendChild(card);
     });
+    if (galCount) {
+      galCount.textContent =
+        "Showing " + items.length + " photos · open any photo and use the arrows to step through";
+    }
   }
   galFilters.forEach((btn) => {
     btn.addEventListener("click", () => {
       galFilters.forEach((b) => b.classList.toggle("active", b === btn));
-      renderGallery(btn.getAttribute("data-gal-filter"));
+      galCat = btn.getAttribute("data-gal-filter");
+      renderGallery();
     });
   });
-  renderGallery("all");
+  renderGallery();
 
   // Pause other showcase videos when one starts playing
   const showcaseVids = document.querySelectorAll(".video-card video, .cms-video-grid video, .stream-duo-video video, .split-showcase video:not([autoplay])");
@@ -559,6 +638,35 @@ document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll('a[href="#media"]').forEach((link) => {
     link.addEventListener("click", () => setMediaCollapsed(true));
   });
+
+  function setAircraft(ac, remember) {
+    aircraft = ac === "a350" ? "a350" : "777";
+    document.documentElement.setAttribute("data-aircraft", aircraft);
+    acPickBtns.forEach((b) => {
+      const on = b.getAttribute("data-ac-pick") === aircraft;
+      b.classList.toggle("active", on);
+      b.setAttribute("aria-selected", on ? "true" : "false");
+    });
+    if (acNote) acNote.textContent = AC_NOTE[aircraft];
+    if (remember) {
+      try { localStorage.setItem("nsky_aircraft", aircraft); } catch (e) {}
+    }
+    // stop every showcase video that the switch just hid
+    document.querySelectorAll(".video-card video, .cms-video-grid video, .stream-duo-video video, .split-showcase video").forEach((v) => {
+      if (!v.paused) v.pause();
+    });
+    lb.classList.remove("open");
+    galCat = "all";
+    galFilters.forEach((b) => b.classList.toggle("active", b.getAttribute("data-gal-filter") === "all"));
+    renderGallery();
+    if (ifeExplorer) ifeExplorer.rebuild();
+    if (cmsExplorer) cmsExplorer.rebuild();
+  }
+
+  acPickBtns.forEach((b) => {
+    b.addEventListener("click", () => setAircraft(b.getAttribute("data-ac-pick"), true));
+  });
+  setAircraft(aircraft, false);
 
   // Session-aware Visit Head Count
   const visitEl = document.getElementById("visit-count");
