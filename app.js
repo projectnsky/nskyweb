@@ -376,11 +376,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const AC_NOTE = { "777": "777-200ER · 777-300ER", "a350": "A350-900 · A350-1000" };
   const acPickBtns = document.querySelectorAll("[data-ac-pick]");
   const acNote = document.getElementById("acbar-note");
+  // PMDG 777 is the default aircraft. A ?ac=a350 link can open the A350 view.
   let aircraft = "777";
-  try {
-    const savedAc = localStorage.getItem("nsky_aircraft");
-    if (savedAc === "777" || savedAc === "a350") aircraft = savedAc;
-  } catch (e) {}
   const urlAc = new URLSearchParams(location.search).get("ac");
   if (urlAc === "777" || urlAc === "a350") aircraft = urlAc;
 
@@ -639,7 +636,7 @@ document.addEventListener("DOMContentLoaded", () => {
     link.addEventListener("click", () => setMediaCollapsed(true));
   });
 
-  function setAircraft(ac, remember) {
+  function setAircraft(ac) {
     aircraft = ac === "a350" ? "a350" : "777";
     document.documentElement.setAttribute("data-aircraft", aircraft);
     acPickBtns.forEach((b) => {
@@ -648,9 +645,6 @@ document.addEventListener("DOMContentLoaded", () => {
       b.setAttribute("aria-selected", on ? "true" : "false");
     });
     if (acNote) acNote.textContent = AC_NOTE[aircraft];
-    if (remember) {
-      try { localStorage.setItem("nsky_aircraft", aircraft); } catch (e) {}
-    }
     // stop every showcase video that the switch just hid
     document.querySelectorAll(".video-card video, .cms-video-grid video, .stream-duo-video video, .split-showcase video").forEach((v) => {
       if (!v.paused) v.pause();
@@ -664,9 +658,9 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   acPickBtns.forEach((b) => {
-    b.addEventListener("click", () => setAircraft(b.getAttribute("data-ac-pick"), true));
+    b.addEventListener("click", () => setAircraft(b.getAttribute("data-ac-pick")));
   });
-  setAircraft(aircraft, false);
+  setAircraft(aircraft);
 
   // Session-aware Visit Head Count
   const visitEl = document.getElementById("visit-count");
